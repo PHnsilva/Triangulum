@@ -3,9 +3,17 @@ on:
   pull_request:
     paths:
       - 'tools/knowledge/**'
-      - 'referencias/catalogo/**'
-      - 'reports/daily/**'
-      - 'docs/knowledge-refinement*'
+      - 'biblioteca/referencias/catalogo/**'
+      - 'biblioteca/relatorios/diarios/**'
+      - 'biblioteca/guias/**'
+      - 'biblioteca/resenhas/**'
+      - 'biblioteca/arquitetura/**'
+      - 'biblioteca/diagramas/**'
+      - 'modelos/**'
+      - 'tools/documentacao/**'
+      - 'README.md'
+      - 'AGENTS.md'
+      - 'CONTRIBUTING.md'
       - '.github/workflows/*knowledge*'
 permissions:
   contents: read
@@ -22,7 +30,7 @@ jobs:
         with:
           node-version: '24'
           package-manager-cache: false
-      - run: node --test tools/knowledge/*.test.mjs exemplos/reservas-de-recursos/codigo/*.test.mjs
+      - run: node --test tools/knowledge/*.test.mjs tools/github-project/*.test.mjs modelos/exemplos/reservas-de-recursos/codigo/*.test.mjs
       - run: node tools/knowledge/validate.mjs
       - run: node tools/documentacao/validar.mjs
       - run: git diff --check

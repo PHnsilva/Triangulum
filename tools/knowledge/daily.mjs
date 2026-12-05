@@ -1,6 +1,6 @@
 import { execFileSync } from 'node:child_process';
 
-export const dailyPath = day => `reports/daily/${day}.json`;
+export const dailyPath = day => `biblioteca/relatorios/diarios/${day}.json`;
 export function validateDaily(record, path) {
   if (record?.kind !== 'daily-validation' || record.schemaVersion !== 1 ||
       !/^\d{4}-\d{2}-\d{2}$/.test(record.day) || path !== dailyPath(record.day) ||
@@ -12,7 +12,7 @@ export function validateDaily(record, path) {
 export function dailyChange({ root, day, baseSha, prs, runner = execFileSync }) {
   const env = Object.fromEntries(Object.entries(process.env).filter(([key]) => !/TOKEN|SECRET|PASSWORD|CREDENTIAL/i.test(key)));
   const checks = [
-    ['node', ['--test', ...runner('git', ['ls-files', 'tools/knowledge/*.test.mjs', 'tools/github-project/*.test.mjs', 'exemplos/reservas-de-recursos/codigo/*.test.mjs'], { cwd: root, encoding: 'utf8' }).trim().split('\n').filter(Boolean)]],
+    ['node', ['--test', ...runner('git', ['ls-files', 'tools/knowledge/*.test.mjs', 'tools/github-project/*.test.mjs', 'modelos/exemplos/reservas-de-recursos/codigo/*.test.mjs'], { cwd: root, encoding: 'utf8' }).trim().split('\n').filter(Boolean)]],
     ['node', ['tools/documentacao/validar.mjs']],
     ['node', ['tools/knowledge/validate.mjs']],
     ['git', ['diff', '--check']]

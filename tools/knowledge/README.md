@@ -1,6 +1,6 @@
 # Refinamento bibliográfico
 
-Ferramenta Node.js 24, sem pacotes npm, modelos de IA, serviços pagos ou execução de código recebido de fontes externas. [Requisitos, decisões, ativação e operação](../../docs/knowledge-refinement.md).
+Ferramenta Node.js 24, sem pacotes npm, modelos de IA, serviços pagos ou execução de código recebido de fontes externas. [Requisitos, decisões, ativação e operação](../../biblioteca/guias/knowledge-refinement.md).
 
 ```sh
 node --test tools/knowledge/*.test.mjs
@@ -22,4 +22,4 @@ O último comando consulta o repositório público e o Crossref em modo somente 
 | `run.mjs` | Coordenação, limites e resumo de execução |
 | `catalog.mjs` | Consulta JSON do catálogo sem rede |
 
-Testes usam dados sintéticos e APIs simuladas para cenários destrutivos e de falha. A [validação da entrega](../../docs/knowledge-refinement-validation.md) distingue esses testes das consultas reais. Para publicar, o workflow usa a REST API do GitHub; não usa credenciais Git persistidas, shell com conteúdo remoto, checkout de branches de PRs ou ações de terceiros para abrir PRs.
+Testes usam dados sintéticos e APIs simuladas para cenários destrutivos e de falha. A [validação da entrega](../../biblioteca/guias/knowledge-refinement-validation.md) distingue esses testes das consultas reais. Para publicar, o workflow usa a REST API do GitHub; não usa credenciais Git persistidas, shell com conteúdo remoto, checkout de branches de PRs ou ações de terceiros para abrir PRs.

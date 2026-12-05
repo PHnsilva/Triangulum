@@ -8,15 +8,16 @@ Acervo brasileiro de engenharia de software para transformar uma ideia em escopo
 
 | Quero | Percurso |
 | --- | --- |
-| Iniciar ou revisar um projeto | [Guia de início](docs/iniciar-projeto.md) → [modelos](templates/projeto/README.md) |
-| Fazer uma escolha de arquitetura | [Guia de decisões por cenário](arquitetura/README.md) → [ADR](templates/projeto/adr.md) |
-| Definir o que desenhar | [Catálogo de diagramas](diagramas/README.md) → [diagramas preenchidos](exemplos/reservas-de-recursos/diagramas.md) |
-| Estruturar issues e acompanhar trabalho | [Guia do Project](docs/github-project.md) → [modelos de issue](https://github.com/PHnsilva/base-de-projetos/issues/new/choose) |
-| Buscar uma referência | [Referências](referencias/README.md) · [Livros](referencias/livros.md) · [Resenhas](resenhas/README.md) |
+| Escolher como organizar código e documentação | [Estruturas por contexto](modelos/estruturas/README.md) |
+| Iniciar ou revisar um projeto | [Guia de início](biblioteca/guias/iniciar-projeto.md) → [modelos](modelos/documentacao/projeto/README.md) |
+| Fazer uma escolha de arquitetura | [Guia de decisões por cenário](biblioteca/arquitetura/README.md) → [ADR](modelos/documentacao/projeto/adr.md) |
+| Definir o que desenhar | [Catálogo de diagramas](biblioteca/diagramas/README.md) → [diagramas preenchidos](modelos/exemplos/reservas-de-recursos/diagramas.md) |
+| Estruturar issues e acompanhar trabalho | [Guia do Project](biblioteca/guias/github-project.md) → [modelos de issue](https://github.com/PHnsilva/base-de-projetos/issues/new/choose) |
+| Buscar uma referência | [Referências](biblioteca/referencias/README.md) · [Livros](biblioteca/referencias/livros.md) · [Resenhas](biblioteca/resenhas/README.md) |
 
 ## Exemplo de ponta a ponta
 
-Um laboratório comunitário quer substituir um formulário avulso por um portal de reservas. O [caso fictício](exemplos/reservas-de-recursos/README.md) acompanha o trabalho da descoberta à entrega e ao feedback.
+Um laboratório comunitário quer substituir um formulário avulso por um portal de reservas. O [caso fictício](modelos/exemplos/reservas-de-recursos/README.md) acompanha o trabalho da descoberta à entrega e ao feedback.
 
 1. **Entenda o problema.** Observe o fluxo atual, identifique partes interessadas e defina o resultado a melhorar.
 2. **Delimite o MVP.** Escolha a primeira jornada de valor, explicite o que fica para depois e registre hipóteses.
@@ -29,19 +30,26 @@ Um laboratório comunitário quer substituir um formulário avulso por um portal
 9. **Demonstre, publique e observe.** Valide com quem usa, faça o piloto com condições de recuperação e acompanhe evidências.
 10. **Aprenda e replaneje.** Use feedback e resultados para revisar requisitos, decisões, prioridade e o modo de trabalhar.
 
-Consulte a [visão](exemplos/reservas-de-recursos/visao.md), os [perfis de acesso](exemplos/reservas-de-recursos/perfis-de-acesso.md) e os [wireframes](exemplos/reservas-de-recursos/wireframes.md) para ver os artefatos preenchidos. A ordem ajuda a entender o exemplo. Descoberta, refinamento, desenho e validação podem se repetir ou ocorrer em paralelo. Veja [como cada etapa aparece no caso](exemplos/reservas-de-recursos/README.md#percurso-iterativo).
+Consulte a [visão](modelos/exemplos/reservas-de-recursos/visao.md), os [perfis de acesso](modelos/exemplos/reservas-de-recursos/perfis-de-acesso.md) e os [wireframes](modelos/exemplos/reservas-de-recursos/wireframes.md) para ver os artefatos preenchidos. A ordem ajuda a entender o exemplo. Descoberta, refinamento, desenho e validação podem se repetir ou ocorrer em paralelo. Veja [como cada etapa aparece no caso](modelos/exemplos/reservas-de-recursos/README.md#percurso-iterativo).
 
 ## Estrutura
 
-| Caminho | Conteúdo |
-| --- | --- |
-| [docs/](docs/) | Início, organização e acompanhamento |
-| [templates/](templates/projeto/) | README, requisitos, decisão, diagramas e testes |
-| [exemplos/](exemplos/) | Documentação, código e testes de um caso fictício |
-| [arquitetura/](arquitetura/) | Abordagens de frontend, backend e serviços e seus trade-offs |
-| [diagramas/](diagramas/) | Escolha de tipo, nível e público, com links para exemplos |
-| [referencias/](referencias/) e [resenhas/](resenhas/) | Leituras, materiais didáticos e dez resenhas autorais |
-| [tools/](tools/) | Verificação de links e exportação de documentação |
+A raiz tem **quatro pastas**, contando a configuração do GitHub. Escolha pelo que quer fazer:
+
+| Pasta | Finalidade | Entradas |
+| --- | --- | --- |
+| [biblioteca/](biblioteca/README.md) | Consultar e aprender | Guias, arquitetura, diagramas, referências e resenhas |
+| [modelos/](modelos/README.md) | Escolher e adaptar | Estruturas de pastas, documentos preenchíveis e exemplos completos |
+| [tools/](tools/README.md) | Executar e verificar | Documentação, configuração do Project e curadoria bibliográfica |
+| [.github/](.github/) | Integrar ao GitHub | Templates de issue e workflows |
+
+README, AGENTS, contribuição e licença ficam como arquivos na raiz. Cada área tem um índice; a [organização do acervo](biblioteca/referencias/estrutura.md) explica onde acrescentar conteúdo.
+
+### Escolher a estrutura de um novo projeto
+
+Compare **[nove estruturas de código](modelos/estruturas/README.md)**: camadas, monólito modular, fatias por caso de uso, processos de negócio, portas e adaptadores, frontend, monorepo, serviços independentes e pipeline de dados. Cada opção traz contexto, hierarquia, fronteiras, testes e documentação.
+
+Escolha também uma das **[quatro organizações documentais](modelos/estruturas/documentacao/README.md)**: por responsabilidade, próxima da capacidade/processo, pela necessidade do leitor ou enxuta. A [pesquisa com fontes primárias e vídeos](modelos/estruturas/fontes.md) explica os critérios e seus limites. As opções são bases de adaptação, não um padrão único para todo projeto.
 
 ## Tecnologias
 
@@ -52,7 +60,7 @@ Consulte a [visão](exemplos/reservas-de-recursos/visao.md), os [perfis de acess
 | Node.js | Ferramentas locais e testes do código de domínio |
 | GitHub | Versionamento, revisão, issues e Project |
 
-Os serviços sugeridos na arquitetura pertencem aos cenários fictícios. A [página do exemplo de reservas](exemplos/reservas-de-recursos/README.md) indica quais partes são executáveis.
+Os serviços sugeridos na arquitetura pertencem aos cenários fictícios. A [página do exemplo de reservas](modelos/exemplos/reservas-de-recursos/README.md) indica quais partes são executáveis.
 
 ## Executar e verificar
 
@@ -62,8 +70,8 @@ Para executar as ferramentas do acervo, use **Node.js 22.2 ou superior**. A cons
 git clone https://github.com/PHnsilva/base-de-projetos.git
 cd base-de-projetos
 node tools/documentacao/validar.mjs
-node --test exemplos/reservas-de-recursos/codigo/regras.test.mjs tools/github-project/configurar.test.mjs
-node tools/documentacao/exportar.mjs exemplos/reservas-de-recursos reservas.zip
+node --test modelos/exemplos/reservas-de-recursos/codigo/regras.test.mjs tools/github-project/configurar.test.mjs
+node tools/documentacao/exportar.mjs modelos/exemplos/reservas-de-recursos reservas.zip
 ```
 
 O [guia das ferramentas](tools/documentacao/README.md) explica a exportação de Markdown, fontes Mermaid e PDF opcional. O ZIP de exemplo reúne os documentos e diagramas-fonte do recorte selecionado.
@@ -74,7 +82,7 @@ Informe o escopo e o destino. Passe a URL pública, o caminho do clone ou os arq
 
 > Leia o AGENTS.md de PHnsilva/base-de-projetos e as instruções aplicáveis no projeto de destino. Selecione os modelos que respondem ao escopo abaixo. Adapte os artefatos, mostre a rastreabilidade e indique como verificar cada entrega.
 
-Alguns ambientes leem `AGENTS.md` quando ele está no projeto ativo. Nos demais, informe o arquivo no pedido. As issues públicas e o [guia do Project](docs/github-project.md) servem de referência mesmo sem acesso ao quadro.
+Alguns ambientes leem `AGENTS.md` quando ele está no projeto ativo. Nos demais, informe o arquivo no pedido. As issues públicas e o [guia do Project](biblioteca/guias/github-project.md) servem de referência mesmo sem acesso ao quadro.
 
 ## Contribuir
 

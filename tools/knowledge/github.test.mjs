@@ -10,7 +10,7 @@ const identity = { name: 'Maintainer', email: '166767898+PHnsilva@users.noreply.
 const metadata = normalizeWork({ DOI: '10.1234/example', title: ['Software engineering survey'],
   author: [{ family: 'Researcher' }], published: { 'date-parts': [[2026]] }, 'container-title': ['Journal'],
   publisher: 'Society', type: 'journal-article', source: 'Crossref', member: '1' }, day, policy);
-const record = buildRecord(metadata, null, ['REFERENCIAS.md'], [], policy);
+const record = buildRecord(metadata, null, ['biblioteca/resenhas/REFERENCIAS.md'], [], policy);
 const change = { path: recordPath(record.doi), record, before: null, reason: 'Index existing metadata.' };
 const plan = { day, changes: [change], warnings: [] };
 const context = { defaultBranch: 'main', baseSha: 'BASE', pendingFingerprint: fingerprint([]), identity };
@@ -90,7 +90,7 @@ test('token must belong to the configured human account; private repos fail clos
 });
 test('pending inventory reads data blobs only and rejects truncated files', async () => {
   const calls = [];
-  const client = { pages: async () => [{ filename: 'referencias/pending.md', status: 'modified', sha: 'BLOB', patch: '+10.1234/example' }],
+  const client = { pages: async () => [{ filename: 'biblioteca/referencias/pending.md', status: 'modified', sha: 'BLOB', patch: '+10.1234/example' }],
     request: async url => { calls.push(url); return url.endsWith('/pulls/1') ? { changed_files: 1 }
       : { encoding: 'base64', size: 40, content: Buffer.from('Pending 10.1234/another').toString('base64') }; } };
   const github = new GitHub(client, policy);

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { buildRecord, brazilDay, canDiscover, classify, doi, editorialNotices, extractDois, normalizeWork,
-  publicationDate, recordPath, relatedVersions, sameTitle, selection, stable, validateRecord } from './core.mjs';
+  isRecordPath, publicationDate, recordPath, relatedVersions, sameTitle, selection, stable, validateRecord } from './core.mjs';
 import { refine } from './refine.mjs';
 import { Budget } from './http.mjs';
 
@@ -51,25 +51,28 @@ test('editorial notices point from notice DOI to original DOI and preserve sourc
 });
 test('protects authored reviews and classics while surfacing retraction evidence', () => {
   const meta = normalizeWork(work({ DOI: policy.protectedDois[0] }), today, policy);
-  const record = buildRecord(meta, null, ['resenhas/a.md'], [{ type: 'retraction', doi: '10.1234/notice' }], policy);
+  const record = buildRecord(meta, null, ['biblioteca/resenhas/a.md'], [{ type: 'retraction', doi: '10.1234/notice' }], policy);
   assert.equal(record.protected, true); assert.ok(record.review.actions.includes('review-context-preserving-warning'));
   assert.ok(!record.review.actions.includes('consider-removal-or-replacement'));
 });
 test('preserves human review status and does not infer obsolete from age', () => {
-  const record = buildRecord(normalizeWork(work({ published: { 'date-parts': [[1972]] } }), today, policy), { origin: 'existing', review: { status: 'human-reviewed' } }, ['REFERENCIAS.md'], [], policy);
+  const record = buildRecord(normalizeWork(work({ published: { 'date-parts': [[1972]] } }), today, policy), { origin: 'existing', review: { status: 'human-reviewed' } }, ['biblioteca/referencias/README.md'], [], policy);
   assert.equal(record.review.status, 'human-reviewed'); assert.deepEqual(record.review.actions, []);
 });
 test('a missing later notice deposit cannot erase a recorded retraction', () => {
   const meta = normalizeWork(work(), today, policy), notice = { type: 'retraction', doi: '10.1234/notice' };
-  const first = buildRecord(meta, null, ['REFERENCIAS.md'], [notice], policy);
-  const next = buildRecord(meta, first, ['REFERENCIAS.md'], [], policy);
+  const first = buildRecord(meta, null, ['biblioteca/referencias/README.md'], [notice], policy);
+  const next = buildRecord(meta, first, ['biblioteca/referencias/README.md'], [], policy);
   assert.deepEqual(next.notices, [notice]); assert.ok(next.review.actions.includes('consider-removal-or-replacement'));
 });
 test('captures DOI version relationships for human comparison', () => {
   assert.deepEqual(relatedVersions(work({ relation: { 'is-version-of': [{ id: '10.1234/older', 'id-type': 'doi' }] } })), [{ relation: 'is-version-of', doi: '10.1234/older' }]);
 });
 test('uses a stable per-DOI filename and rejects wrong paths', () => {
-  const record = buildRecord(normalizeWork(work(), today, policy), null, ['REFERENCIAS.md'], [], policy);
+  assert.equal(isRecordPath(recordPath('10.1234/example')), true);
+  assert.equal(isRecordPath('referencias/catalogo/' + 'a'.repeat(64) + '.json'), false);
+  assert.equal(isRecordPath('biblioteca/referencias/catalogo/../' + 'a'.repeat(64) + '.json'), false);
+  const record = buildRecord(normalizeWork(work(), today, policy), null, ['biblioteca/referencias/README.md'], [], policy);
   assert.equal(validateRecord(record), record);
   assert.throws(() => validateRecord(record, '../escape.json'));
   assert.equal(recordPath(record.doi), recordPath(record.doi));
@@ -89,33 +92,33 @@ test('weekly and global quotas include pending records', () => {
   assert.equal(canDiscover(Array.from({ length: 60 }, () => ({ origin: 'discovery', selectedOn: '2020-01-01' })), [], today, policy), false);
 });
 test('indexes a legacy reference without changing authored Markdown', async () => {
-  const docs = [['REFERENCIAS.md', '[ref](https://doi.org/10.1234/example)']];
+  const docs = [['biblioteca/referencias/README.md', '[ref](https://doi.org/10.1234/example)']];
   const input = inventory(docs); const result = await refine(options({ inventory: input, source: source([work()]) }));
   assert.equal(result.changes.length, 1); assert.equal(result.changes[0].record.origin, 'existing');
   assert.deepEqual([...input.documents], docs);
 });
 test('stable metadata yields no commit; citation count and indexed timestamp do not churn', async () => {
-  const first = await refine(options({ inventory: inventory([['REFERENCIAS.md', '10.1234/example']]), source: source([work()]) }));
-  const second = await refine(options({ inventory: inventory([['REFERENCIAS.md', '10.1234/example']], [first.changes[0].record]), source: source([work({ 'is-referenced-by-count': 999, indexed: { timestamp: 100 } })]) }));
+  const first = await refine(options({ inventory: inventory([['biblioteca/referencias/README.md', '10.1234/example']]), source: source([work()]) }));
+  const second = await refine(options({ inventory: inventory([['biblioteca/referencias/README.md', '10.1234/example']], [first.changes[0].record]), source: source([work({ 'is-referenced-by-count': 999, indexed: { timestamp: 100 } })]) }));
   assert.equal(second.changes.length, 0);
 });
 test('updates corrected metadata, classification and editorial notices', async () => {
-  const previous = buildRecord(normalizeWork(work(), today, policy), null, ['REFERENCIAS.md'], [], policy);
-  const result = await refine(options({ inventory: inventory([['REFERENCIAS.md', '10.1234/example']], [previous]),
+  const previous = buildRecord(normalizeWork(work(), today, policy), null, ['biblioteca/referencias/README.md'], [], policy);
+  const result = await refine(options({ inventory: inventory([['biblioteca/referencias/README.md', '10.1234/example']], [previous]),
     source: source([work({ publisher: 'Corrected Society' })], [{ type: 'correction', doi: '10.1234/notice', source: 'publisher', evidence: 'https://api.crossref.org/works/10.1234%2Fnotice' }]) }));
   assert.equal(result.changes[0].record.publisher, 'Corrected Society');
   assert.ok(result.changes[0].record.review.actions.includes('review-correction'));
 });
 test('pending DOI, path and entire changed legacy document block conflicting maintenance', async () => {
-  for (const pending of [{ ...emptyPending(), dois: ['10.1234/example'] }, { ...emptyPending(), paths: ['REFERENCIAS.md'] },
+  for (const pending of [{ ...emptyPending(), dois: ['10.1234/example'] }, { ...emptyPending(), paths: ['biblioteca/referencias/README.md'] },
     { ...emptyPending(), paths: [recordPath('10.1234/example')] }]) {
-    const result = await refine(options({ inventory: inventory([['REFERENCIAS.md', '10.1234/example']]), source: source([work()]), pending }));
+    const result = await refine(options({ inventory: inventory([['biblioteca/referencias/README.md', '10.1234/example']]), source: source([work()]), pending }));
     assert.equal(result.changes.length, 0);
   }
 });
 test('does not remove a reference on 404, malformed metadata, or unavailable notice source', async () => {
   for (const src of [source([]), source([work({ author: [] })]), { ...source([work()]), notices: async () => { throw new Error('offline'); } }]) {
-    const result = await refine(options({ inventory: inventory([['REFERENCIAS.md', '10.1234/example']]), source: src }));
+    const result = await refine(options({ inventory: inventory([['biblioteca/referencias/README.md', '10.1234/example']]), source: src }));
     assert.equal(result.changes.length, 0);
   }
 });
@@ -130,7 +133,7 @@ test('adds at most one new candidate with selection evidence and pending human r
 });
 test('discovery rejects title duplicates, pending titles and retracted candidates', async () => {
   const meta = normalizeWork(work({ DOI: '10.1234/another' }), today, policy);
-  for (const input of [options({ inventory: inventory([], [{ ...buildRecord(meta, null, ['REFERENCIAS.md'], [], policy) }]), source: source([work()]) }),
+  for (const input of [options({ inventory: inventory([], [{ ...buildRecord(meta, null, ['biblioteca/referencias/README.md'], [], policy) }]), source: source([work()]) }),
     options({ pending: { ...emptyPending(), texts: [work().title[0]] }, source: source([work()]) }),
     options({ source: source([work()], [{ type: 'retraction', doi: '10.1234/notice' }]) })]) {
     assert.equal((await refine(input)).changes.length, 0);
@@ -145,6 +148,6 @@ test('deadline preserves previously validated work and stops new lookups', async
   let time = 0, calls = 0; const budget = new Budget({ now: () => time, searchMs: 5000 });
   const works = [work({ DOI: '10.1234/a' }), work({ DOI: '10.1234/b' })];
   const src = { ...source(works), lookup: async id => { calls++; return works.find(w => doi(w.DOI) === id); }, notices: async () => { time = 6000; return []; } };
-  const result = await refine(options({ budget, source: src, inventory: inventory([['REFERENCIAS.md', '10.1234/a 10.1234/b']]) }));
+  const result = await refine(options({ budget, source: src, inventory: inventory([['biblioteca/referencias/README.md', '10.1234/a 10.1234/b']]) }));
   assert.equal(result.changes.length, 1); assert.equal(calls, 1); assert.ok(result.warnings.length);
 });

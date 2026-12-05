@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 
-export const CATALOG = 'referencias/catalogo/';
+export const CATALOG = 'biblioteca/referencias/catalogo/';
 export const stable = value => JSON.stringify(value, null, 2) + '\n';
 export const text = value => String(value ?? '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
 export const titleKey = value => text(value).normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
@@ -10,7 +10,7 @@ export function doi(value) {
   return /^10\.\d{4,9}\/[^\s<>"?#]+$/i.test(result) ? result.toLowerCase() : null;
 }
 export const recordPath = id => CATALOG + createHash('sha256').update(id).digest('hex') + '.json';
-export const isRecordPath = path => /^referencias\/catalogo\/[a-f0-9]{64}\.json$/.test(path);
+export const isRecordPath = path => /^biblioteca\/referencias\/catalogo\/[a-f0-9]{64}\.json$/.test(path);
 export function extractDois(value) {
   return [...new Set([...String(value).matchAll(/10\.\d{4,9}\/(?:[^\s<>"\[\]{}]|%[\da-f]{2})+/gi)]
     .map(x => {
@@ -64,7 +64,7 @@ export function selection(work, metadata, policy) {
 }
 export function buildRecord(metadata, previous, locations, notices, policy) {
   const origin = previous?.origin ?? (locations.length ? 'existing' : 'discovery');
-  const protectedReference = previous?.protected === true || policy.protectedDois.includes(metadata.doi) || locations.some(x => x.startsWith('resenhas/'));
+  const protectedReference = previous?.protected === true || policy.protectedDois.includes(metadata.doi) || locations.some(x => x.startsWith('biblioteca/resenhas/'));
   // A later missing deposit must not silently erase a previously observed warning.
   notices = [...new Map([...(previous?.notices ?? []), ...notices].map(n => [stable(n), n])).values()]
     .sort((a, b) => stable(a).localeCompare(stable(b)));

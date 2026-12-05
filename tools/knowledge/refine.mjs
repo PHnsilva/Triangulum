@@ -11,8 +11,8 @@ export function localInventory(root) {
     if (isRecordPath(file)) {
       const record = validateRecord(JSON.parse(readFileSync(root + '/' + file, 'utf8')), file);
       records.set(record.doi, record);
-    } else if (/\.md$/i.test(file) && !file.startsWith('docs/knowledge-refinement') &&
-        /^(REFERENCIAS\.md|resenhas\/|referencias\/|arquitetura\/|docs\/|exemplos\/)/.test(file)) {
+    } else if (/\.md$/i.test(file) && !file.startsWith('biblioteca/guias/knowledge-refinement') &&
+        /^(biblioteca\/|modelos\/exemplos\/)/.test(file)) {
       documents.set(file, readFileSync(root + '/' + file, 'utf8'));
     }
   }
