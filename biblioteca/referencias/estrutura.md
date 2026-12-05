@@ -1,6 +1,6 @@
 # Organização do acervo
 
-A raiz tem quatro pastas: `.github/`, `biblioteca/`, `modelos/` e `tools/`. A divisão acompanha o que a pessoa quer fazer: consultar, adaptar ou executar. A configuração do GitHub mantém seu caminho convencional.
+A raiz tem três pastas: `.github/`, `biblioteca/` e `modelos/`. A divisão acompanha o que a pessoa quer fazer: consultar ou adaptar. A configuração do GitHub mantém seu caminho convencional.
 
 | Caminho | Responsabilidade |
 | --- | --- |
@@ -12,7 +12,6 @@ A raiz tem quatro pastas: `.github/`, `biblioteca/`, `modelos/` e `tools/`. A di
 | [modelos/estruturas/](../../modelos/estruturas/README.md) | Estruturas de código e documentação para comparar |
 | [modelos/documentacao/](../../modelos/documentacao/projeto/README.md) | Moldes preenchíveis |
 | [modelos/exemplos/](../../modelos/exemplos/README.md) | Casos fictícios preenchidos, código e testes |
-| [tools/](../../tools/README.md) | Ferramentas e seus contratos de execução |
 | [.github/](../../.github/) | Templates de issue e workflows exigidos pelo GitHub |
 
 ## Navegação e crescimento
@@ -21,7 +20,7 @@ Cada prateleira tem índice próprio. Um documento tem uma fonte principal; outr
 
 O README principal apresenta o acervo e os caminhos de consulta. AGENTS orienta a seleção por pessoas e assistentes de IA. Contribuição e licença ficam visíveis na raiz.
 
-Novos relatórios da automação bibliográfica são produzidos em `biblioteca/relatorios/diarios/`, para que a execução não abra uma quinta pasta na raiz. Saídas de exportação são artefatos locais e não precisam ser versionadas.
+Ferramentas e suas rotinas executáveis ficam em repositórios separados. A ferramenta de diagramas está em [PHnsilva/diagramas](https://github.com/PHnsilva/diagramas). O agendamento bibliográfico local foi retirado junto das ferramentas; as fichas existentes permanecem consultáveis.
 
 ## Migração de caminhos
 

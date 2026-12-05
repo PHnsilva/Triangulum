@@ -28,6 +28,6 @@ As descrições de vídeo servem para localizar o conteúdo. As regras detalhada
 
 ## Decisão para esta Base
 
-A raiz atual usa quatro entradas: `.github/`, `biblioteca/`, `modelos/` e `tools/`. O critério editorial é separar **consulta**, **adaptação** e **execução**, preservando a configuração exigida pelo GitHub.
+A raiz atual usa três entradas: `.github/`, `biblioteca/` e `modelos/`. O critério editorial é separar **consulta** e **adaptação**, preservando a configuração exigida pelo GitHub.
 
 Essa composição é uma decisão do acervo, não uma estrutura oficial atribuída a uma das fontes. O limite visual de quatro pastas é uma preferência do mantenedor, sem alegação de superioridade estatística. Reveja o arranjo quando os índices deixarem de ajudar a localizar conteúdo.

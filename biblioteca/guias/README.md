@@ -8,6 +8,6 @@
 | Planejar issues, campos, sprints e views | [GitHub Project](github-project.md) |
 | Entender a organização desta Base | [Estrutura do acervo](../referencias/estrutura.md) |
 | Conferir critérios de qualidade do acervo | [Revisão do acervo](revisao-do-acervo.md) |
-| Entender a curadoria automática | [Operação](knowledge-refinement.md) e [evidências](knowledge-refinement-validation.md) |
+| Consultar o histórico da curadoria | [Operação](knowledge-refinement.md) e [evidências](knowledge-refinement-validation.md) |
 
 O percurso de engenharia é iterativo. A organização das pastas ajuda a localizar artefatos; o estado do trabalho e sua ordem de execução pertencem ao backlog e ao Project.

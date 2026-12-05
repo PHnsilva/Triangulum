@@ -10,4 +10,4 @@ Consulte princípios, guias e leituras antes de escolher o que adaptar. Para cop
 | [Referências](referencias/README.md) | Fontes externas, livros e catálogo bibliográfico |
 | [Resenhas](resenhas/README.md) | Dez leituras autorais em Markdown e PDF |
 
-Cada área tem um índice. Mantenha o material explicativo aqui; os moldes preenchíveis e exemplos ficam em `modelos/`, e o código de ferramentas em `tools/`. Relatórios gerados pela rotina bibliográfica ficam em `biblioteca/relatorios/` quando houver execução que os produza.
+Cada área tem um índice. Mantenha o material explicativo aqui; os moldes preenchíveis e exemplos ficam em `modelos/`. Ferramentas são mantidas em repositórios separados; a ferramenta de diagramas fica em [PHnsilva/diagramas](https://github.com/PHnsilva/diagramas).

@@ -1,3 +1,5 @@
+ > **Registro histórico:** a implementação em `tools/` e o workflow diário foram retirados da Base. Os comandos abaixo documentam a versão anterior e não executam no estado atual. Consulte a [revisão preservada](https://github.com/PHnsilva/base-de-projetos/blob/0779cefb17de755855eb782db3ab811edc746399/tools/knowledge/README.md). As fichas e resenhas permanecem disponíveis.
+
 # Validação do refinamento bibliográfico
 
 Issue de entrega: [#18](https://github.com/PHnsilva/base-de-projetos/issues/18). Verificação iniciada em 26/11 e continuada em **27/11/2026**, horário de Brasília. Base inspecionada: `b156c6d35a19349fecdd5d2a7ac97e51a74ace3e`. O [PR #16](https://github.com/PHnsilva/base-de-projetos/pull/16) foi inventariado e preservado. A licença, instruções, templates de issues, catálogos, resenhas, documentação de biblioteca/arquitetura/Project e ferramentas existentes orientaram o recorte.

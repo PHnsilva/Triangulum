@@ -1,6 +1,6 @@
 # Base de Projetos
 
-Acervo brasileiro de engenharia de software para transformar uma ideia em escopo, decisões de arquitetura e entregas verificáveis. Reúne modelos, um projeto fictício com código e diagramas, ferramentas de documentação e leituras para estudantes, equipes e assistentes de IA.
+Acervo brasileiro de engenharia de software para transformar uma ideia em escopo, decisões de arquitetura e entregas verificáveis. Reúne modelos, um projeto fictício com código e diagramas, leituras para estudantes, equipes e assistentes de IA.
 
 [Começar](#comece-por-aqui) · [Exemplo](#exemplo-de-ponta-a-ponta) · [Estrutura](#estrutura) · [Executar](#executar-e-verificar) · [Contribuir](#contribuir) · [Autoria](#autoria) · [Licença](#licença)
 
@@ -34,13 +34,12 @@ Consulte a [visão](modelos/exemplos/reservas-de-recursos/visao.md), os [perfis 
 
 ## Estrutura
 
-A raiz tem **quatro pastas**, contando a configuração do GitHub. Escolha pelo que quer fazer:
+A raiz tem **três pastas**, contando a configuração do GitHub. Escolha pelo que quer fazer:
 
 | Pasta | Finalidade | Entradas |
 | --- | --- | --- |
 | [biblioteca/](biblioteca/README.md) | Consultar e aprender | Guias, arquitetura, diagramas, referências e resenhas |
 | [modelos/](modelos/README.md) | Escolher e adaptar | Estruturas de pastas, documentos preenchíveis e exemplos completos |
-| [tools/](tools/README.md) | Executar e verificar | Documentação, configuração do Project e curadoria bibliográfica |
 | [.github/](.github/) | Integrar ao GitHub | Templates de issue e workflows |
 
 README, AGENTS, contribuição e licença ficam como arquivos na raiz. Cada área tem um índice; a [organização do acervo](biblioteca/referencias/estrutura.md) explica onde acrescentar conteúdo.
@@ -57,24 +56,22 @@ Escolha também uma das **[quatro organizações documentais](modelos/estruturas
 | --- | --- |
 | Markdown | Documentos, especificações e templates |
 | Mermaid e SVG | Diagramas que acompanham os exemplos e wireframe de baixa fidelidade |
-| Node.js | Ferramentas locais e testes do código de domínio |
+| Node.js | Testes do código de domínio |
 | GitHub | Versionamento, revisão, issues e Project |
 
 Os serviços sugeridos na arquitetura pertencem aos cenários fictícios. A [página do exemplo de reservas](modelos/exemplos/reservas-de-recursos/README.md) indica quais partes são executáveis.
 
 ## Executar e verificar
 
-Para executar as ferramentas do acervo, use **Node.js 22.2 ou superior**. A consulta aos documentos funciona diretamente pelo GitHub.
+Para executar o exemplo de domínio, use **Node.js 22.2 ou superior**. A consulta aos documentos funciona diretamente pelo GitHub.
 
 ```sh
 git clone https://github.com/PHnsilva/base-de-projetos.git
 cd base-de-projetos
-node tools/documentacao/validar.mjs
-node --test modelos/exemplos/reservas-de-recursos/codigo/regras.test.mjs tools/github-project/configurar.test.mjs
-node tools/documentacao/exportar.mjs modelos/exemplos/reservas-de-recursos reservas.zip
+node --test modelos/exemplos/reservas-de-recursos/codigo/regras.test.mjs
 ```
 
-O [guia das ferramentas](tools/documentacao/README.md) explica a exportação de Markdown, fontes Mermaid e PDF opcional. O ZIP de exemplo reúne os documentos e diagramas-fonte do recorte selecionado.
+A ferramenta de diagramas tem repositório próprio: [PHnsilva/diagramas](https://github.com/PHnsilva/diagramas). Consulte nele as instruções e a disponibilidade da ferramenta. A Base mantém exemplos, fontes de diagramas e documentação.
 
 ## Usar com um assistente de IA
 

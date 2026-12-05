@@ -30,7 +30,7 @@ O calendário aplicado usa S1 de **23 a 29/11/2026**, S2 de **30/11 a 06/12**, S
 | S4 | [#13](https://github.com/PHnsilva/base-de-projetos/issues/13) | Task | Ciclo de vida | M / 3 | Baixa | 3–6 | [#15](https://github.com/PHnsilva/base-de-projetos/issues/15) |
 | S4 | [#14](https://github.com/PHnsilva/base-de-projetos/issues/14) | Task | Notificações | L / 5 | Baixa | 1–7 | [#15](https://github.com/PHnsilva/base-de-projetos/issues/15) |
 
-A [configuração do exemplo](../../tools/github-project/reservas.json) contém a ordem, as cores e a janela de cada item. As issues explicam a natureza do trabalho, os critérios e as evidências correspondentes.
+A [configuração do exemplo](../../modelos/exemplos/reservas-de-recursos/planejamento.json) contém a ordem, as cores e a janela de cada item. As issues explicam a natureza do trabalho, os critérios e as evidências correspondentes.
 
 ```mermaid
 flowchart TD
@@ -99,7 +99,7 @@ As cores do tipo nativo vêm das opções da conta. "Natureza" no corpo explica 
 
 ## Aplicação e verificação
 
-A [ferramenta do Project](../../tools/github-project/README.md) calcula as sprints e grava campos, cartões, tipos, milestones e dependências quando executada com acesso à conta. O [roteiro das abas](../../tools/github-project/README.md#ajustar-as-abas-existentes) detalha os agrupamentos e a verificação visual no quadro.
+O [roteiro das abas](views-do-project.md) detalha agrupamentos e verificação visual. Preencha os campos, tipos, milestones e dependências no GitHub conforme o plano; o configurador executável não faz parte da Base.
 
 ## Templates no GitHub
 

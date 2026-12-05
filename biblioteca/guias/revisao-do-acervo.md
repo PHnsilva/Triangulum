@@ -1,3 +1,5 @@
+> **Registro de validações anteriores:** as verificações de exportação e configuração abaixo se referem à revisão preservada nos links. As ferramentas executáveis foram retiradas desta Base; para diagramas, consulte [PHnsilva/diagramas](https://github.com/PHnsilva/diagramas).
+
 # Verificação desta revisão
 
 | Solicitação do mantenedor | Artefato para revisar |
@@ -7,8 +9,8 @@
 | Casos de uso, requisitos, RAS, histórias, cenários, wireframe e acesso | [Percurso do exemplo](../../modelos/exemplos/reservas-de-recursos/README.md) |
 | Diagramas por mini-escopo e tipos distintos | [Catálogo](../diagramas/README.md), [reservas](../../modelos/exemplos/reservas-de-recursos/diagramas.md), [UML complementar](../diagramas/exemplos-complementares.md) e [dados](../diagramas/modelagem-de-dados.md) |
 | Guias de arquitetura com decisões concretas | [Cenários](../arquitetura/README.md), [frontend](../arquitetura/frontend.md) e [backend](../arquitetura/backend-servicos.md) |
-| Sprints, campos coloridos, marcos e bloqueios | [Plano e views](github-project.md) e [configuração](../../tools/github-project/README.md) |
-| Índices para pessoas e assistentes diferentes | [Guia de consulta](../../AGENTS.md), [templates](../../modelos/documentacao/projeto/README.md), [ferramentas](../../tools/README.md) e [referências](../referencias/README.md) |
+| Sprints, campos coloridos, marcos e bloqueios | [Plano e views](github-project.md) e [configuração](views-do-project.md) |
+| Índices para pessoas e assistentes diferentes | [Guia de consulta](../../AGENTS.md), [templates](../../modelos/documentacao/projeto/README.md), [ferramentas](https://github.com/PHnsilva/base-de-projetos/blob/0779cefb17de755855eb782db3ab811edc746399/tools/README.md) e [referências](../referencias/README.md) |
 
 ## Verificações executadas
 
@@ -27,10 +29,10 @@ A [issue #17](https://github.com/PHnsilva/base-de-projetos/issues/17) concentra 
 | Links | Verificador de destinos locais executado após a inclusão dos SVGs |
 | Autoria e revisão | Autor e committer dos commits de trabalho vinculados a PHnsilva. Revisão automática do Codex desativada apenas neste repositório; PR permanece sujeito à avaliação do mantenedor |
 
-A renderização usou Mermaid CLI 12.2.0 e PlantUML 1.2026.10 com Temurin 21. As ferramentas foram executadas localmente. A exportação padrão preserva Markdown, imagens e fontes; o PDF opcional conserva blocos Mermaid como código, conforme o [contrato do exportador](../../tools/documentacao/README.md#incluir-pdf).
+A renderização usou Mermaid CLI 12.2.0 e PlantUML 1.2026.10 com Temurin 21. As ferramentas foram executadas localmente. A exportação padrão preserva Markdown, imagens e fontes; o PDF opcional conserva blocos Mermaid como código, conforme o [contrato do exportador](https://github.com/PHnsilva/base-de-projetos/blob/0779cefb17de755855eb782db3ab811edc746399/tools/documentacao/README.md#incluir-pdf).
 
 ## Limites do exemplo executável
 
 O acervo implementa funções puras de domínio. O sistema fictício de reservas não inclui frontend, API, autenticação ou adaptador de banco executáveis. CT-04, CT-07 e CT-08 descrevem a validação que o projeto de destino deve implementar. A renderização dos diagramas e os testes do acervo não demonstram concorrência transacional, isolamento por sessão ou recuperação de rede do produto.
 
-O configurador preenche campos e relações do Project, mas não reorganiza suas views. A organização visual é uma configuração persistida do quadro, descrita no [guia](github-project.md) e no [roteiro de reprodução](../../tools/github-project/README.md#ajustar-as-abas-existentes).
+O configurador preenche campos e relações do Project, mas não reorganiza suas views. A organização visual é uma configuração persistida do quadro, descrita no [guia](github-project.md) e no [roteiro de reprodução](views-do-project.md).
