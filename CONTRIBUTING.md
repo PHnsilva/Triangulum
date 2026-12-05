@@ -15,4 +15,4 @@ Ao mover arquivos, ajuste links, comandos, caminhos de catálogo e filtros de CI
 
 Execute `node --test modelos/exemplos/reservas-de-recursos/codigo/regras.test.mjs`, confira links, diagramas e a rastreabilidade dos artefatos alterados.
 
-A ferramenta de diagramas fica em [PHnsilva/diagramas](https://github.com/PHnsilva/diagramas). O catálogo bibliográfico e as evidências anteriores permanecem para consulta; a rotina executável e seu agendamento foram retirados junto de `tools/`. Revisão científica e merge continuam com o mantenedor.
+A ferramenta de diagramas fica em [PHnsilva/nodiagranm](https://github.com/PHnsilva/nodiagranm). O catálogo bibliográfico e as evidências anteriores permanecem para consulta; a rotina executável e seu agendamento foram retirados junto de `tools/`. Revisão científica e merge continuam com o mantenedor.

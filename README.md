@@ -71,7 +71,7 @@ cd base-de-projetos
 node --test modelos/exemplos/reservas-de-recursos/codigo/regras.test.mjs
 ```
 
-A ferramenta de diagramas tem repositório próprio: [PHnsilva/diagramas](https://github.com/PHnsilva/diagramas). Consulte nele as instruções e a disponibilidade da ferramenta. A Base mantém exemplos, fontes de diagramas e documentação.
+A ferramenta de diagramas tem repositório próprio: [PHnsilva/nodiagranm](https://github.com/PHnsilva/nodiagranm). Consulte nele as instruções e a disponibilidade da ferramenta. A Base mantém exemplos, fontes de diagramas e documentação.
 
 ## Usar com um assistente de IA
 

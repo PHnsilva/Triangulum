@@ -1,4 +1,4 @@
-> **Registro de validações anteriores:** as verificações de exportação e configuração abaixo se referem à revisão preservada nos links. As ferramentas executáveis foram retiradas desta Base; para diagramas, consulte [PHnsilva/diagramas](https://github.com/PHnsilva/diagramas).
+> **Registro de validações anteriores:** as verificações de exportação e configuração abaixo se referem à revisão preservada nos links. As ferramentas executáveis foram retiradas desta Base; para diagramas, consulte [PHnsilva/nodiagranm](https://github.com/PHnsilva/nodiagranm).
 
 # Verificação desta revisão
 

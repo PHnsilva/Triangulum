@@ -20,7 +20,7 @@ Cada prateleira tem índice próprio. Um documento tem uma fonte principal; outr
 
 O README principal apresenta o acervo e os caminhos de consulta. AGENTS orienta a seleção por pessoas e assistentes de IA. Contribuição e licença ficam visíveis na raiz.
 
-Ferramentas e suas rotinas executáveis ficam em repositórios separados. A ferramenta de diagramas está em [PHnsilva/diagramas](https://github.com/PHnsilva/diagramas). O agendamento bibliográfico local foi retirado junto das ferramentas; as fichas existentes permanecem consultáveis.
+Ferramentas e suas rotinas executáveis ficam em repositórios separados. A ferramenta de diagramas está em [PHnsilva/nodiagranm](https://github.com/PHnsilva/nodiagranm). O agendamento bibliográfico local foi retirado junto das ferramentas; as fichas existentes permanecem consultáveis.
 
 ## Migração de caminhos
 

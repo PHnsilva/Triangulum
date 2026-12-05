@@ -9,7 +9,7 @@ Use o escopo aprovado e as instruções do projeto de destino como ponto de part
 | Comparar abordagens | [Arquitetura](biblioteca/arquitetura/README.md) e [diagramas](biblioteca/diagramas/README.md) |
 | Ligar requisitos, issues e testes | [Exemplo de reservas](modelos/exemplos/reservas-de-recursos/README.md) e [guia do Project](biblioteca/guias/github-project.md) |
 | Fundamentar uma decisão | [Referências](biblioteca/referencias/README.md) e fontes originais |
-| Verificar exemplos | [Contribuição](CONTRIBUTING.md); ferramenta de diagramas em [PHnsilva/diagramas](https://github.com/PHnsilva/diagramas) |
+| Verificar exemplos | [Contribuição](CONTRIBUTING.md); ferramenta de diagramas em [PHnsilva/nodiagranm](https://github.com/PHnsilva/nodiagranm) |
 
 Mantenha no máximo quatro pastas na raiz deste acervo, incluindo `.github/`: `biblioteca/`, `modelos/` e `.github/`. A Base não mantém ferramentas executáveis em `tools/`; elas têm repositórios próprios. Consulte os índices antes de criar conteúdo. Esse arranjo organiza a Base; a estrutura de cada projeto de destino deve ser escolhida pelo seu contexto.
 
