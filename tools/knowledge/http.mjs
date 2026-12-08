@@ -23,7 +23,7 @@ export class Client {
       const crossref = target.hostname === 'api.crossref.org';
       const pause = crossref ? Math.max(0, this.nextCrossref - this.clock()) : 0;
       if (pause) { this.budget.check(phase, pause + 1000); await this.wait(pause); }
-      const headers = { Accept: 'application/json', 'User-Agent': 'base-de-projetos-knowledge-refinement/1.0 (https://github.com/PHnsilva/base-de-projetos)' };
+      const headers = { Accept: 'application/json', 'User-Agent': 'triangulum-knowledge-refinement/1.0 (https://github.com/PHnsilva/Triangulum)' };
       if (!crossref) {
         headers.Accept = 'application/vnd.github+json'; headers['X-GitHub-Api-Version'] = '2026-03-10';
         headers['Time-Zone'] = 'America/Sao_Paulo';

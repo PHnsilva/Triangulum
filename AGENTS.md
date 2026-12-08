@@ -1,5 +1,7 @@
 # Guia para pessoas e assistentes de IA
 
+Este é o acervo **▲ Triangulum**, mantido em `PHnsilva/Triangulum`.
+
 Use o escopo aprovado e as instruções do projeto de destino como ponto de partida. Consulte o material do acervo conforme a necessidade.
 
 | Objetivo | Ponto de entrada |

@@ -25,7 +25,7 @@ export function dailyChange({ root, day, baseSha, prs, runner = execFileSync }) 
     }
   });
   const record = { schemaVersion: 1, kind: 'daily-validation', day, baseSha,
-    run: process.env.GITHUB_RUN_ID ? `https://github.com/PHnsilva/base-de-projetos/actions/runs/${process.env.GITHUB_RUN_ID}` : null,
+    run: process.env.GITHUB_RUN_ID ? `https://github.com/PHnsilva/Triangulum/actions/runs/${process.env.GITHUB_RUN_ID}` : null,
     checks, pendingPRs: prs.map(p => ({ number: p.number, sha: p.head.sha, url: p.html_url })),
     nextAction: checks.some(c => c.status === 'failed') ? 'Corrigir as verificações que falharam antes de integrar.' :
       prs.length ? 'Revisar os PRs pendentes e consolidar as alterações aprovadas.' : 'Verificações concluídas; nenhuma pendência aberta na consulta.' };

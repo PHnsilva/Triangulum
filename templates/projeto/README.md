@@ -12,4 +12,4 @@ Escolha as seções conforme o escopo e a equipe. Remova instruções de preench
 - [Casos de uso](casos-de-uso.md) para objetivos dos atores, fluxo principal e alternativas.
 - [Histórias e cenários](historias-e-cenarios.md) para fatias de valor e aceite verificável.
 - [Interface e acesso](interface-e-acesso.md) para wireframes, estados e matriz de perfis.
-- [Modelos nativos de issue](https://github.com/PHnsilva/base-de-projetos/issues/new/choose) para entrega, defeito e investigação.
+- [Modelos nativos de issue](https://github.com/PHnsilva/Triangulum/issues/new/choose) para entrega, defeito e investigação.

@@ -24,7 +24,7 @@ concurrency:
 jobs:
   refine:
     if: >-
-      github.repository == 'PHnsilva/base-de-projetos' &&
+      github.repository == 'PHnsilva/Triangulum' &&
       github.event.repository.visibility == 'public' &&
       (github.event_name == 'workflow_dispatch' || vars.KNOWLEDGE_REFINEMENT_ENABLED == 'true')
     runs-on: ubuntu-24.04
