@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "origin": "discovery",
+  "doi": "10.1109/jas.2024.124971",
+  "title": "When Software Security Meets Large Language Models: A Survey",
+  "authors": [
+    "Xiaogang Zhu",
+    "Wei Zhou",
+    "Qing-Long Han",
+    "Wanlun Ma",
+    "Sheng Wen",
+    "Yang Xiang"
+  ],
+  "published": "2025-02",
+  "venue": "IEEE/CAA Journal of Automatica Sinica",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "type": "journal-article",
+  "topics": [
+    "artificial-intelligence",
+    "security"
+  ],
+  "provenance": {
+    "registry": "Crossref",
+    "member": "263",
+    "metadata": "https://api.crossref.org/works/10.1109%2Fjas.2024.124971",
+    "resolver": "https://doi.org/10.1109/jas.2024.124971"
+  },
+  "locations": [],
+  "protected": false,
+  "notices": [],
+  "relatedVersions": [],
+  "review": {
+    "status": "needs-human-reading",
+    "actions": [],
+    "limitation": "Registry metadata and title rules do not establish scientific quality, relevance in context, or absence of retractions."
+  },
+  "selection": {
+    "matchedTerms": [
+      "survey"
+    ],
+    "rule": "title-topic-and-evidence-term-v1"
+  },
+  "selectedOn": "2026-12-08"
+}
