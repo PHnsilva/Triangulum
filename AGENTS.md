@@ -2,10 +2,16 @@
 
 Este é o acervo **▲ Triangulum**, mantido em `PHnsilva/Triangulum`.
 
-Use o escopo aprovado e as instruções do projeto de destino como ponto de partida. Consulte o material do acervo conforme a necessidade.
+Em ambiente novo, leia primeiro [INICIAR-AGENTE.md](INICIAR-AGENTE.md) e o [guia de configuração](biblioteca/guias/configurar-agentes.md). Descubra as ferramentas e acessos reais; peça intervenção explicando a ação, o alvo e a permissão mínima. Não copie credenciais nem espere outra sessão apenas pelo uso da mesma CLI.
+
+Este repositório é uma base de consulta para conceber outros repositórios. Regras de negócio, RF/RNF/RAS, arquitetura e stack concretos pertencem ao projeto consumidor. Comece pelas instruções e fatos existentes no destino; quando faltarem decisões materiais, use o roteiro de descoberta para perguntar ao responsável. Leia o índice e somente as fichas pertinentes; não carregue o catálogo inteiro nem imponha um modelo sem comparar o contexto.
+
+Consulte a [finalidade da base](biblioteca/guias/base-referencias.md) e o [plano corrigido](biblioteca/guias/plano-modulos-sprints.md). As estruturas existentes e as futuras devem distinguir proposta de modelo pronto.
 
 | Objetivo | Ponto de entrada |
 | --- | --- |
+| Comparar tecnologias com fontes e cautelas | [Catálogo por necessidade](biblioteca/tecnologias/README.md) e [índice estruturado](biblioteca/tecnologias/indice.json) |
+| Preservar convenções nativas de pastas | [Perfis documentados pelos mantenedores](modelos/estruturas/convencoes-oficiais.md); diferencie essas convenções de escolhas de domínio |
 | Organizar pastas | [Estruturas por contexto](modelos/estruturas/README.md) e [organização documental](modelos/estruturas/documentacao/README.md) |
 | Planejar | [Guia de início](biblioteca/guias/iniciar-projeto.md) e [modelos](modelos/documentacao/projeto/README.md) |
 | Comparar abordagens | [Arquitetura](biblioteca/arquitetura/README.md) e [diagramas](biblioteca/diagramas/README.md) |

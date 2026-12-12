@@ -4,6 +4,8 @@ Opções de base para comparar antes de criar diretórios. Cada página mostra u
 
 ## Escolha pelo problema
 
+Para pontos de entrada definidos por ferramentas, comece pelas [quatro convenções oficiais conferidas](convencoes-oficiais.md): Next.js, SvelteKit, Python/PyPA e Rust/Cargo. Elas distinguem contratos do framework de escolhas autorais; as nove propostas abaixo continuam sendo alternativas de organização por contexto. [PDF das convenções](convencoes-oficiais.pdf).
+
 | Opção | Contexto que favorece a escolha | Unidade principal de organização |
 | --- | --- | --- |
 | [01 · Camadas](01-camadas.md) | Aplicação pequena com fluxo técnico simples | Responsabilidade técnica |

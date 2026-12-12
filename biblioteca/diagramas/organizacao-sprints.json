@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "diagram": "activity",
+  "title": "Triangulum: evolução da base de referência",
+  "summary": "Sequência sugerida sem datas, mais conservadora que as dependências mínimas. T05/T06 preparam contratos; ferramentas prontas não são pré-requisito do piloto manual.",
+  "nodes": [
+    {
+      "id": "inicio",
+      "type": "initial"
+    },
+    {
+      "id": "abrir",
+      "type": "fork"
+    },
+    {
+      "id": "t01",
+      "type": "action",
+      "name": "T01: Catálogo de estruturas de pastas por contexto"
+    },
+    {
+      "id": "t02",
+      "type": "action",
+      "name": "T02: Roteiro de descoberta do escopo e qualidade de RF/RNF/RAS"
+    },
+    {
+      "id": "unir",
+      "type": "join"
+    },
+    {
+      "id": "t03",
+      "type": "action",
+      "name": "T03: fichas de arquitetura e tecnologia"
+    },
+    {
+      "id": "t04",
+      "type": "action",
+      "name": "T04: consulta seletiva e protocolo do agente"
+    },
+    {
+      "id": "paralelo",
+      "type": "fork"
+    },
+    {
+      "id": "t07",
+      "type": "action",
+      "name": "T07: expandir e validar modelos de pastas"
+    },
+    {
+      "id": "t08",
+      "type": "action",
+      "name": "T08: curadoria das referências"
+    },
+    {
+      "id": "interfaces",
+      "type": "action",
+      "name": "T05/T06: contratos das quatro ferramentas"
+    },
+    {
+      "id": "integrar",
+      "type": "join"
+    },
+    {
+      "id": "t09",
+      "type": "action",
+      "name": "T09: piloto manual e medição de benefício"
+    },
+    {
+      "id": "t10",
+      "type": "action",
+      "name": "T10: decidir automação futura de pastas"
+    },
+    {
+      "id": "fim",
+      "type": "final"
+    }
+  ],
+  "flows": [
+    {
+      "from": "inicio",
+      "to": "abrir"
+    },
+    {
+      "from": "abrir",
+      "to": "t01"
+    },
+    {
+      "from": "abrir",
+      "to": "t02"
+    },
+    {
+      "from": "t01",
+      "to": "unir"
+    },
+    {
+      "from": "t02",
+      "to": "unir"
+    },
+    {
+      "from": "unir",
+      "to": "t03"
+    },
+    {
+      "from": "t03",
+      "to": "t04"
+    },
+    {
+      "from": "t04",
+      "to": "paralelo"
+    },
+    {
+      "from": "paralelo",
+      "to": "t07"
+    },
+    {
+      "from": "paralelo",
+      "to": "t08"
+    },
+    {
+      "from": "paralelo",
+      "to": "interfaces"
+    },
+    {
+      "from": "t07",
+      "to": "integrar"
+    },
+    {
+      "from": "t08",
+      "to": "integrar"
+    },
+    {
+      "from": "interfaces",
+      "to": "integrar"
+    },
+    {
+      "from": "integrar",
+      "to": "t09"
+    },
+    {
+      "from": "t09",
+      "to": "t10"
+    },
+    {
+      "from": "t10",
+      "to": "fim"
+    }
+  ]
+}

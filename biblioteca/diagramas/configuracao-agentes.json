@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "diagram": "activity",
+  "title": "Preparação guiada de um novo agente",
+  "summary": "Fluxo genérico proposto. Credenciais e permissões pertencem ao ambiente; instruções públicas não concedem acesso.",
+  "nodes": [
+    {
+      "id": "inicio",
+      "type": "initial"
+    },
+    {
+      "id": "entrada",
+      "type": "action",
+      "name": "Ler INICIAR-AGENTE.md e instruções do destino"
+    },
+    {
+      "id": "verificar",
+      "type": "action",
+      "name": "Verificar ferramentas, conta, alvo e acessos necessários"
+    },
+    {
+      "id": "acesso",
+      "type": "decision",
+      "name": "Preparação autorizada é suficiente?"
+    },
+    {
+      "id": "pedir",
+      "type": "action",
+      "name": "Explicar o bloqueio e pedir a intervenção mínima"
+    },
+    {
+      "id": "preparar",
+      "type": "action",
+      "name": "Aplicar configuração autorizada e validar a tarefa"
+    },
+    {
+      "id": "relatar",
+      "type": "action",
+      "name": "Registrar o que foi testado e as pendências"
+    },
+    {
+      "id": "fim",
+      "type": "final"
+    }
+  ],
+  "flows": [
+    {
+      "from": "inicio",
+      "to": "entrada"
+    },
+    {
+      "from": "entrada",
+      "to": "verificar"
+    },
+    {
+      "from": "verificar",
+      "to": "acesso"
+    },
+    {
+      "from": "acesso",
+      "to": "pedir",
+      "guard": "não"
+    },
+    {
+      "from": "pedir",
+      "to": "verificar",
+      "label": "após intervenção ou mudança de estado"
+    },
+    {
+      "from": "acesso",
+      "to": "preparar",
+      "guard": "sim"
+    },
+    {
+      "from": "preparar",
+      "to": "relatar"
+    },
+    {
+      "from": "relatar",
+      "to": "fim"
+    }
+  ]
+}
