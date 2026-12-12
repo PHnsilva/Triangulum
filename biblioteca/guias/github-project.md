@@ -1,6 +1,6 @@
-# Project da Base de Projetos
+# Project do ▲ Triangulum
 
-O quadro [Base de Projetos · Acervo e evolução](https://github.com/users/PHnsilva/projects/13) acompanha a manutenção do acervo e serve para estudar um backlog fictício. Use [as issues didáticas](https://github.com/PHnsilva/base-de-projetos/issues?q=is%3Aissue%20label%3Aexemplo) e [as issues de manutenção](https://github.com/PHnsilva/base-de-projetos/issues?q=is%3Aissue%20-label%3Aexemplo) como listas públicas. O Project é privado e contém as 12 issues didáticas, com campos e relações nativas preenchidos, além do PR de evolução do acervo. Sua consulta depende do acesso à conta.
+O quadro [Project do Triangulum](https://github.com/users/PHnsilva/projects/13) acompanha a manutenção do acervo e serve para estudar um backlog fictício. Use [as issues didáticas](https://github.com/PHnsilva/Triangulum/issues?q=is%3Aissue%20label%3Aexemplo) e [as issues de manutenção](https://github.com/PHnsilva/Triangulum/issues?q=is%3Aissue%20-label%3Aexemplo) como listas públicas. O Project é privado e contém as 12 issues didáticas, com campos e relações nativas preenchidos, além do PR de evolução do acervo. Sua consulta depende do acesso à conta.
 
 ## Camadas do backlog
 
@@ -17,18 +17,18 @@ O calendário aplicado usa S1 de **23 a 29/11/2026**, S2 de **30/11 a 06/12**, S
 
 | Sprint | Issue | Tipo nativo previsto | Funcionalidade | Tamanho / peso | Prioridade | Dias na sprint | Bloqueada por |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| S1 | [#10](https://github.com/PHnsilva/base-de-projetos/issues/10) | Task | Planejamento | M / 3 | Alta | 1–3 | — |
-| S1 | [#11](https://github.com/PHnsilva/base-de-projetos/issues/11) | Task | Decisão | P / 2 | Alta | 4–6 | [#10](https://github.com/PHnsilva/base-de-projetos/issues/10) |
-| S1 | [#9](https://github.com/PHnsilva/base-de-projetos/issues/9) | Task | Solicitação | M / 3 | Média | 4–7 | [#10](https://github.com/PHnsilva/base-de-projetos/issues/10) |
-| S2 | [#5](https://github.com/PHnsilva/base-de-projetos/issues/5) | Feature | Solicitação | M / 3 | Alta | 1–3 | [#9](https://github.com/PHnsilva/base-de-projetos/issues/9), [#11](https://github.com/PHnsilva/base-de-projetos/issues/11) |
-| S2 | [#4](https://github.com/PHnsilva/base-de-projetos/issues/4) | Bug | Decisão | L / 5 | Alta | 4–7 | [#5](https://github.com/PHnsilva/base-de-projetos/issues/5), [#11](https://github.com/PHnsilva/base-de-projetos/issues/11) |
-| S2 | [#8](https://github.com/PHnsilva/base-de-projetos/issues/8) | Feature | Histórico | M / 3 | Média | 4–7 | [#5](https://github.com/PHnsilva/base-de-projetos/issues/5), [#11](https://github.com/PHnsilva/base-de-projetos/issues/11) |
-| S3 | [#3](https://github.com/PHnsilva/base-de-projetos/issues/3) | Task | Decisão | P / 2 | Média | 1–4 | [#11](https://github.com/PHnsilva/base-de-projetos/issues/11) |
-| S3 | [#12](https://github.com/PHnsilva/base-de-projetos/issues/12) | Task | Operação | M / 3 | Alta | 1–4 | [#4](https://github.com/PHnsilva/base-de-projetos/issues/4), [#8](https://github.com/PHnsilva/base-de-projetos/issues/8), [#11](https://github.com/PHnsilva/base-de-projetos/issues/11) |
-| S3 | [#15](https://github.com/PHnsilva/base-de-projetos/issues/15) | Task | Operação | M / 3 | Alta | 5–7 | [#12](https://github.com/PHnsilva/base-de-projetos/issues/12) |
-| S4 | [#2](https://github.com/PHnsilva/base-de-projetos/issues/2) | Task | Agenda | M / 3 | Baixa | 1–4 | [#15](https://github.com/PHnsilva/base-de-projetos/issues/15) |
-| S4 | [#13](https://github.com/PHnsilva/base-de-projetos/issues/13) | Task | Ciclo de vida | M / 3 | Baixa | 3–6 | [#15](https://github.com/PHnsilva/base-de-projetos/issues/15) |
-| S4 | [#14](https://github.com/PHnsilva/base-de-projetos/issues/14) | Task | Notificações | L / 5 | Baixa | 1–7 | [#15](https://github.com/PHnsilva/base-de-projetos/issues/15) |
+| S1 | [#10](https://github.com/PHnsilva/Triangulum/issues/10) | Task | Planejamento | M / 3 | Alta | 1–3 | — |
+| S1 | [#11](https://github.com/PHnsilva/Triangulum/issues/11) | Task | Decisão | P / 2 | Alta | 4–6 | [#10](https://github.com/PHnsilva/Triangulum/issues/10) |
+| S1 | [#9](https://github.com/PHnsilva/Triangulum/issues/9) | Task | Solicitação | M / 3 | Média | 4–7 | [#10](https://github.com/PHnsilva/Triangulum/issues/10) |
+| S2 | [#5](https://github.com/PHnsilva/Triangulum/issues/5) | Feature | Solicitação | M / 3 | Alta | 1–3 | [#9](https://github.com/PHnsilva/Triangulum/issues/9), [#11](https://github.com/PHnsilva/Triangulum/issues/11) |
+| S2 | [#4](https://github.com/PHnsilva/Triangulum/issues/4) | Bug | Decisão | L / 5 | Alta | 4–7 | [#5](https://github.com/PHnsilva/Triangulum/issues/5), [#11](https://github.com/PHnsilva/Triangulum/issues/11) |
+| S2 | [#8](https://github.com/PHnsilva/Triangulum/issues/8) | Feature | Histórico | M / 3 | Média | 4–7 | [#5](https://github.com/PHnsilva/Triangulum/issues/5), [#11](https://github.com/PHnsilva/Triangulum/issues/11) |
+| S3 | [#3](https://github.com/PHnsilva/Triangulum/issues/3) | Task | Decisão | P / 2 | Média | 1–4 | [#11](https://github.com/PHnsilva/Triangulum/issues/11) |
+| S3 | [#12](https://github.com/PHnsilva/Triangulum/issues/12) | Task | Operação | M / 3 | Alta | 1–4 | [#4](https://github.com/PHnsilva/Triangulum/issues/4), [#8](https://github.com/PHnsilva/Triangulum/issues/8), [#11](https://github.com/PHnsilva/Triangulum/issues/11) |
+| S3 | [#15](https://github.com/PHnsilva/Triangulum/issues/15) | Task | Operação | M / 3 | Alta | 5–7 | [#12](https://github.com/PHnsilva/Triangulum/issues/12) |
+| S4 | [#2](https://github.com/PHnsilva/Triangulum/issues/2) | Task | Agenda | M / 3 | Baixa | 1–4 | [#15](https://github.com/PHnsilva/Triangulum/issues/15) |
+| S4 | [#13](https://github.com/PHnsilva/Triangulum/issues/13) | Task | Ciclo de vida | M / 3 | Baixa | 3–6 | [#15](https://github.com/PHnsilva/Triangulum/issues/15) |
+| S4 | [#14](https://github.com/PHnsilva/Triangulum/issues/14) | Task | Notificações | L / 5 | Baixa | 1–7 | [#15](https://github.com/PHnsilva/Triangulum/issues/15) |
 
 A [configuração do exemplo](../../modelos/exemplos/reservas-de-recursos/planejamento.json) contém a ordem, as cores e a janela de cada item. As issues explicam a natureza do trabalho, os critérios e as evidências correspondentes.
 
@@ -64,7 +64,7 @@ O mapa destaca o caminho do piloto. Documentação e preparação de testes pode
 
 A iteração aparece como cabeçalho de cada faixa no Kanban. É possível ver simultaneamente tarefas de uma sprint em estados diferentes sem trocar de aba. A tabela Sprints e carga compara as janelas. Por funcionalidade encontra a prototipação e a implementação da Solicitação mesmo em sprints distintas. Dependências destaca o que exige uma entrega anterior. Evolução do acervo mantém a revisão real visível sem misturá-la ao calendário do produto fictício.
 
-As cinco views didáticas usam `is:open label:exemplo`. Dependências acrescenta `is:blocked`; o filtro foi conferido contra as relações nativas e retorna 11 issues. O recorte complementar `is:open label:exemplo -is:blocked` retorna apenas #10 neste estado inicial. Conforme os bloqueadores forem concluídos, o conjunto muda. Evolução do acervo usa `is:open -label:exemplo` e inclui a [issue #17](https://github.com/PHnsilva/base-de-projetos/issues/17) e o [PR #16](https://github.com/PHnsilva/base-de-projetos/pull/16) em In review, atribuídos ao mantenedor. O aceite da issue depende da revisão do PR.
+As cinco views didáticas usam `is:open label:exemplo`. Dependências acrescenta `is:blocked`; o filtro foi conferido contra as relações nativas e retorna 11 issues. O recorte complementar `is:open label:exemplo -is:blocked` retorna apenas #10 neste estado inicial. Conforme os bloqueadores forem concluídos, o conjunto muda. Evolução do acervo usa `is:open -label:exemplo` e inclui a [issue #17](https://github.com/PHnsilva/Triangulum/issues/17) e o [PR #16](https://github.com/PHnsilva/Triangulum/pull/16) em In review, atribuídos ao mantenedor. O aceite da issue depende da revisão do PR.
 
 Use filtros para exemplos, defeitos e responsáveis sem ocupar abas separadas. Em **Backlog**, mantenha a entrada sem limite de coluna. Use limite de WIP em **In progress** se a equipe tiver um acordo. [Agrupamento e cartões do GitHub](https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-board-layout)
 
@@ -92,18 +92,18 @@ Essas referências fundamentam a organização, sem impor seu volume de trabalho
 | Funcionalidade | Seleção nativa, usada para cartões e agrupamento | Solicitação em azul, Decisão em roxo, Histórico em verde, Operação em laranja, entre outras |
 | Início e entrega planejados | Campos de data | Datas calculadas dentro da sprint a partir de um início escolhido |
 | Milestone | Campo da issue e da tabela | MVP de reservas ou Evolução de reservas |
-| Dependências | Relação nativa **Blocked by** no painel da issue | A dependência liga duas issues da Base. Exemplo de verificação: #4 depende de #5 e #11 |
+| Dependências | Relação nativa **Blocked by** no painel da issue | A dependência liga duas issues do acervo. Exemplo de verificação: #4 depende de #5 e #11 |
 | Responsável | Assignees da issue quando houver dono acordado | Os exemplos registram papéis esperados para a revisão |
 
 As cores do tipo nativo vêm das opções da conta. "Natureza" no corpo explica o trabalho em mais detalhe sem criar onze tipos. Aplique cores aos campos selecionáveis em vez de repetir categorias nos títulos. [Tipos de issue no GitHub](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/managing-issue-types)
 
 ## Aplicação e verificação
 
-O [roteiro das abas](views-do-project.md) detalha agrupamentos e verificação visual. Preencha os campos, tipos, milestones e dependências no GitHub conforme o plano; o configurador executável não faz parte da Base.
+O [roteiro das abas](views-do-project.md) detalha agrupamentos e verificação visual. Preencha os campos, tipos, milestones e dependências no GitHub conforme o plano; o configurador executável não faz parte do acervo.
 
 ## Templates no GitHub
 
-O diretório `.github/ISSUE_TEMPLATE` contém a configuração nativa do seletor de novas issues. Os documentos e modelos de engenharia permanecem no [acervo de templates](../../modelos/documentacao/projeto/README.md). Para abrir uma issue, use o [seletor do GitHub](https://github.com/PHnsilva/base-de-projetos/issues/new/choose). [Documentação dos templates nativos](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)
+O diretório `.github/ISSUE_TEMPLATE` contém a configuração nativa do seletor de novas issues. Os documentos e modelos de engenharia permanecem no [acervo de templates](../../modelos/documentacao/projeto/README.md). Para abrir uma issue, use o [seletor do GitHub](https://github.com/PHnsilva/Triangulum/issues/new/choose). [Documentação dos templates nativos](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)
 
 ## Fluxo e metadados
 
@@ -116,9 +116,9 @@ O diretório `.github/ISSUE_TEMPLATE` contém a configuração nativa do seletor
 
 | Para conferir… | Exemplos |
 | --- | --- |
-| Descoberta, protótipo e decisão de arquitetura | [#10](https://github.com/PHnsilva/base-de-projetos/issues/10) · [#9](https://github.com/PHnsilva/base-de-projetos/issues/9) · [#11](https://github.com/PHnsilva/base-de-projetos/issues/11) |
-| Funcionalidade, concorrência e documentação | [#5](https://github.com/PHnsilva/base-de-projetos/issues/5) · [#8](https://github.com/PHnsilva/base-de-projetos/issues/8) · [#4](https://github.com/PHnsilva/base-de-projetos/issues/4) · [#3](https://github.com/PHnsilva/base-de-projetos/issues/3) |
-| Evidência de teste, publicação e operação | [#12](https://github.com/PHnsilva/base-de-projetos/issues/12) · [#15](https://github.com/PHnsilva/base-de-projetos/issues/15) |
-| Investigar evolução com limites e hipóteses | [#2](https://github.com/PHnsilva/base-de-projetos/issues/2) · [#13](https://github.com/PHnsilva/base-de-projetos/issues/13) · [#14](https://github.com/PHnsilva/base-de-projetos/issues/14) |
+| Descoberta, protótipo e decisão de arquitetura | [#10](https://github.com/PHnsilva/Triangulum/issues/10) · [#9](https://github.com/PHnsilva/Triangulum/issues/9) · [#11](https://github.com/PHnsilva/Triangulum/issues/11) |
+| Funcionalidade, concorrência e documentação | [#5](https://github.com/PHnsilva/Triangulum/issues/5) · [#8](https://github.com/PHnsilva/Triangulum/issues/8) · [#4](https://github.com/PHnsilva/Triangulum/issues/4) · [#3](https://github.com/PHnsilva/Triangulum/issues/3) |
+| Evidência de teste, publicação e operação | [#12](https://github.com/PHnsilva/Triangulum/issues/12) · [#15](https://github.com/PHnsilva/Triangulum/issues/15) |
+| Investigar evolução com limites e hipóteses | [#2](https://github.com/PHnsilva/Triangulum/issues/2) · [#13](https://github.com/PHnsilva/Triangulum/issues/13) · [#14](https://github.com/PHnsilva/Triangulum/issues/14) |
 
-Consulte os [modelos de issue](https://github.com/PHnsilva/base-de-projetos/issues/new/choose) e siga a [matriz de rastreabilidade](../../modelos/exemplos/reservas-de-recursos/especificacao.md#matriz-de-rastreabilidade) antes de adaptar um exemplo.
+Consulte os [modelos de issue](https://github.com/PHnsilva/Triangulum/issues/new/choose) e siga a [matriz de rastreabilidade](../../modelos/exemplos/reservas-de-recursos/especificacao.md#matriz-de-rastreabilidade) antes de adaptar um exemplo.

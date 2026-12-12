@@ -1,4 +1,4 @@
-> **Registro de validações anteriores:** as verificações de exportação e configuração abaixo se referem à revisão preservada nos links. As ferramentas executáveis foram retiradas desta Base; para diagramas, consulte [PHnsilva/nodiagranm](https://github.com/PHnsilva/nodiagranm).
+> **Registro de validações anteriores:** as verificações de exportação e configuração abaixo se referem à revisão preservada nos links. As ferramentas executáveis foram retiradas deste acervo; para diagramas, consulte [PHnsilva/nodiagranm](https://github.com/PHnsilva/nodiagranm).
 
 # Verificação desta revisão
 
@@ -10,13 +10,13 @@
 | Diagramas por mini-escopo e tipos distintos | [Catálogo](../diagramas/README.md), [reservas](../../modelos/exemplos/reservas-de-recursos/diagramas.md), [UML complementar](../diagramas/exemplos-complementares.md) e [dados](../diagramas/modelagem-de-dados.md) |
 | Guias de arquitetura com decisões concretas | [Cenários](../arquitetura/README.md), [frontend](../arquitetura/frontend.md) e [backend](../arquitetura/backend-servicos.md) |
 | Sprints, campos coloridos, marcos e bloqueios | [Plano e views](github-project.md) e [configuração](views-do-project.md) |
-| Índices para pessoas e assistentes diferentes | [Guia de consulta](../../AGENTS.md), [templates](../../modelos/documentacao/projeto/README.md), [ferramentas](https://github.com/PHnsilva/base-de-projetos/blob/0779cefb17de755855eb782db3ab811edc746399/tools/README.md) e [referências](../referencias/README.md) |
+| Índices para pessoas e assistentes diferentes | [Guia de consulta](../../AGENTS.md), [templates](../../modelos/documentacao/projeto/README.md), [ferramentas](https://github.com/PHnsilva/Triangulum/blob/0779cefb17de755855eb782db3ab811edc746399/tools/README.md) e [referências](../referencias/README.md) |
 
 ## Verificações executadas
 
 Validação em Windows, em 22/11/2026, com Node.js 24.22.3.
 
-A [issue #17](https://github.com/PHnsilva/base-de-projetos/issues/17) concentra o aceite desta entrega. A mudança está no [PR #16](https://github.com/PHnsilva/base-de-projetos/pull/16), aberto para revisão do mantenedor.
+A [issue #17](https://github.com/PHnsilva/Triangulum/issues/17) concentra o aceite desta entrega. A mudança está no [PR #16](https://github.com/PHnsilva/Triangulum/pull/16), aberto para revisão do mantenedor.
 
 | Área | Método e resultado |
 | --- | --- |
@@ -29,7 +29,7 @@ A [issue #17](https://github.com/PHnsilva/base-de-projetos/issues/17) concentra 
 | Links | Verificador de destinos locais executado após a inclusão dos SVGs |
 | Autoria e revisão | Autor e committer dos commits de trabalho vinculados a PHnsilva. Revisão automática do Codex desativada apenas neste repositório; PR permanece sujeito à avaliação do mantenedor |
 
-A renderização usou Mermaid CLI 12.2.0 e PlantUML 1.2026.10 com Temurin 21. As ferramentas foram executadas localmente. A exportação padrão preserva Markdown, imagens e fontes; o PDF opcional conserva blocos Mermaid como código, conforme o [contrato do exportador](https://github.com/PHnsilva/base-de-projetos/blob/0779cefb17de755855eb782db3ab811edc746399/tools/documentacao/README.md#incluir-pdf).
+A renderização usou Mermaid CLI 12.2.0 e PlantUML 1.2026.10 com Temurin 21. As ferramentas foram executadas localmente. A exportação padrão preserva Markdown, imagens e fontes; o PDF opcional conserva blocos Mermaid como código, conforme o [contrato do exportador](https://github.com/PHnsilva/Triangulum/blob/0779cefb17de755855eb782db3ab811edc746399/tools/documentacao/README.md#incluir-pdf).
 
 ## Limites do exemplo executável
 

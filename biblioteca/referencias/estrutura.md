@@ -2,6 +2,10 @@
 
 A raiz tem três pastas: `.github/`, `biblioteca/` e `modelos/`. A divisão acompanha o que a pessoa quer fazer: consultar ou adaptar. A configuração do GitHub mantém seu caminho convencional.
 
+![Fluxo de consulta, adaptação e contribuição no Triangulum](../diagramas/navegacao-acervo.png)
+
+Diagrama de atividades gerado localmente com Nodiagranm 0.2.0, a partir da [fonte editável](../diagramas/navegacao-acervo.json). Ele mostra o percurso no acervo; a arquitetura do exemplo de reservas permanece em seus próprios diagramas.
+
 | Caminho | Responsabilidade |
 | --- | --- |
 | [biblioteca/guias/](../guias/README.md) | Início de projeto, acompanhamento e manutenção |
@@ -36,4 +40,4 @@ Links internos, comandos, paths de CI e localização do catálogo acompanham a 
 
 ## Critérios e pesquisa
 
-Veja a [comparação de fontes primárias e vídeos](../../modelos/estruturas/fontes.md). A organização editorial da Base não é uma arquitetura de aplicação. Os [nove modelos de código](../../modelos/estruturas/README.md) e as [quatro opções documentais](../../modelos/estruturas/documentacao/README.md) mostram alternativas para projetos de destino.
+Veja a [comparação de fontes primárias e vídeos](../../modelos/estruturas/fontes.md). A organização editorial do acervo não é uma arquitetura de aplicação. Os [nove modelos de código](../../modelos/estruturas/README.md) e as [quatro opções documentais](../../modelos/estruturas/documentacao/README.md) mostram alternativas para projetos de destino.

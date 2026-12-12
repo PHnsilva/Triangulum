@@ -1,6 +1,6 @@
-# Base de Projetos
+# ▲ Triangulum
 
-Acervo brasileiro de engenharia de software para transformar uma ideia em escopo, decisões de arquitetura e entregas verificáveis. Reúne modelos, um projeto fictício com código e diagramas, leituras para estudantes, equipes e assistentes de IA.
+Triangulum é um acervo brasileiro de engenharia de software para transformar uma ideia em escopo, decisões de arquitetura e entregas verificáveis. Reúne modelos, um projeto fictício com código e diagramas, leituras para estudantes, equipes e assistentes de IA.
 
 [Começar](#comece-por-aqui) · [Exemplo](#exemplo-de-ponta-a-ponta) · [Estrutura](#estrutura) · [Executar](#executar-e-verificar) · [Contribuir](#contribuir) · [Autoria](#autoria) · [Licença](#licença)
 
@@ -12,7 +12,7 @@ Acervo brasileiro de engenharia de software para transformar uma ideia em escopo
 | Iniciar ou revisar um projeto | [Guia de início](biblioteca/guias/iniciar-projeto.md) → [modelos](modelos/documentacao/projeto/README.md) |
 | Fazer uma escolha de arquitetura | [Guia de decisões por cenário](biblioteca/arquitetura/README.md) → [ADR](modelos/documentacao/projeto/adr.md) |
 | Definir o que desenhar | [Catálogo de diagramas](biblioteca/diagramas/README.md) → [diagramas preenchidos](modelos/exemplos/reservas-de-recursos/diagramas.md) |
-| Estruturar issues e acompanhar trabalho | [Guia do Project](biblioteca/guias/github-project.md) → [modelos de issue](https://github.com/PHnsilva/base-de-projetos/issues/new/choose) |
+| Estruturar issues e acompanhar trabalho | [Guia do Project](biblioteca/guias/github-project.md) → [modelos de issue](https://github.com/PHnsilva/Triangulum/issues/new/choose) |
 | Buscar uma referência | [Referências](biblioteca/referencias/README.md) · [Livros](biblioteca/referencias/livros.md) · [Resenhas](biblioteca/resenhas/README.md) |
 
 ## Exemplo de ponta a ponta
@@ -66,24 +66,24 @@ Os serviços sugeridos na arquitetura pertencem aos cenários fictícios. A [pá
 Para executar o exemplo de domínio, use **Node.js 22.2 ou superior**. A consulta aos documentos funciona diretamente pelo GitHub.
 
 ```sh
-git clone https://github.com/PHnsilva/base-de-projetos.git
-cd base-de-projetos
+git clone https://github.com/PHnsilva/Triangulum.git
+cd Triangulum
 node --test modelos/exemplos/reservas-de-recursos/codigo/regras.test.mjs
 ```
 
-A ferramenta de diagramas tem repositório próprio: [PHnsilva/nodiagranm](https://github.com/PHnsilva/nodiagranm). Consulte nele as instruções e a disponibilidade da ferramenta. A Base mantém exemplos, fontes de diagramas e documentação.
+A ferramenta de diagramas tem repositório próprio: [PHnsilva/nodiagranm](https://github.com/PHnsilva/nodiagranm). Consulte nele as instruções e a disponibilidade da ferramenta. O Triangulum mantém exemplos, fontes de diagramas e documentação.
 
 ## Usar com um assistente de IA
 
 Informe o escopo e o destino. Passe a URL pública, o caminho do clone ou os arquivos, de acordo com o acesso do assistente.
 
-> Leia o AGENTS.md de PHnsilva/base-de-projetos e as instruções aplicáveis no projeto de destino. Selecione os modelos que respondem ao escopo abaixo. Adapte os artefatos, mostre a rastreabilidade e indique como verificar cada entrega.
+> Leia o AGENTS.md de PHnsilva/Triangulum e as instruções aplicáveis no projeto de destino. Selecione os modelos que respondem ao escopo abaixo. Adapte os artefatos, mostre a rastreabilidade e indique como verificar cada entrega.
 
 Alguns ambientes leem `AGENTS.md` quando ele está no projeto ativo. Nos demais, informe o arquivo no pedido. As issues públicas e o [guia do Project](biblioteca/guias/github-project.md) servem de referência mesmo sem acesso ao quadro.
 
 ## Contribuir
 
-Descreva o problema, para quem ele importa e como a mudança pode ser revisada. O [guia de contribuição](CONTRIBUTING.md) apresenta o fluxo e a validação. Acompanhe as [issues do acervo](https://github.com/PHnsilva/base-de-projetos/issues) e o [Project](https://github.com/users/PHnsilva/projects/13).
+Descreva o problema, para quem ele importa e como a mudança pode ser revisada. O [guia de contribuição](CONTRIBUTING.md) apresenta o fluxo e a validação. Acompanhe as [issues do acervo](https://github.com/PHnsilva/Triangulum/issues) e o [Project](https://github.com/users/PHnsilva/projects/13).
 
 ## Autoria
 

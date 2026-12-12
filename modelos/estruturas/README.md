@@ -37,10 +37,10 @@ Opções de base para comparar antes de criar diretórios. Cada página mostra u
 
 ## Convenções destes exemplos
 
-Cada raiz apresentada tem até **quatro pastas, contando `.github/`**. README, licença e arquivos de configuração continuam na raiz quando ferramentas exigirem. Esse limite atende à apresentação desta Base e destes modelos; adapte-o às convenções do framework e à realidade do projeto.
+Cada raiz apresentada tem até **quatro pastas, contando `.github/`**. README, licença e arquivos de configuração continuam na raiz quando ferramentas exigirem. Esse limite atende à apresentação deste acervo e destes modelos; adapte-o às convenções do framework e à realidade do projeto.
 
 As listas aninhadas representam diretórios e arquivos. Nomes com extensão representam arquivos ilustrativos, sem prometer implementação. Os nomes do código são exemplos; ajuste à linguagem. As quatro opções documentais se encaixam no diretório `documentacao/` indicado em cada estrutura.
 
 Não organize código por sprint: sprints mudam no planejamento, enquanto fronteiras de código precisam acompanhar responsabilidades estáveis. Processo de negócio também não é etapa do ciclo de desenvolvimento.
 
-Leia primeiro [a comparação das fontes](fontes.md). Para entender a organização da própria Base, consulte [Estrutura do acervo](../../biblioteca/referencias/estrutura.md).
+Leia primeiro [a comparação das fontes](fontes.md). Para entender a organização do próprio Triangulum, consulte [Estrutura do acervo](../../biblioteca/referencias/estrutura.md).

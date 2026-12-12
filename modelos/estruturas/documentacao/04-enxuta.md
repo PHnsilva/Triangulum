@@ -26,6 +26,6 @@ Se especificação ficar difícil de navegar, separe casos de uso e requisitos s
 
 Em todo movimento, preserve histórico e ajuste links, diagramas, comandos e navegação. Não adicione diretórios vazios para simular maturidade.
 
-**Critério editorial:** esta opção é uma síntese da Base para equipes pequenas, sem pretensão de template universal. Use os [modelos preenchíveis](../../documentacao/projeto/README.md) conforme necessidade.
+**Critério editorial:** esta opção é uma síntese do acervo para equipes pequenas, sem pretensão de template universal. Use os [modelos preenchíveis](../../documentacao/projeto/README.md) conforme necessidade.
 
 [Comparar opções documentais](README.md)

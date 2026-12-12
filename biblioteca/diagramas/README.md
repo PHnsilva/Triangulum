@@ -2,11 +2,13 @@
 
 Escolha a situação de revisão e o menor conjunto que ajuda a decidir. Mantenha visões diferentes quando o público ou a pergunta mudar. Variantes arquiteturais precisam de legenda, recorte e fonte.
 
+Para localizar o material deste repositório, consulte o [fluxo de navegação no acervo](../referencias/estrutura.md), disponível em PNG com fonte editável do Nodiagranm.
+
 ## Ferramenta de diagramas em repositório separado
 
 A ferramenta de diagramas do mantenedor fica em **[PHnsilva/nodiagranm](https://github.com/PHnsilva/nodiagranm)**. Sua implementação, instalação e instruções de uso pertencem àquele repositório. Consulte o estado publicado lá antes de executar; a existência do repositório não significa que a ferramenta já esteja disponível.
 
-Esta pasta reúne o catálogo, orientações e exemplos de diagramas. A Base não mantém uma cópia da ferramenta nem uma pasta `tools/`.
+Esta pasta reúne o catálogo, orientações e exemplos de diagramas. O Triangulum não mantém uma cópia da ferramenta nem uma pasta `tools/`.
 
 ## Escolher pelo escopo
 

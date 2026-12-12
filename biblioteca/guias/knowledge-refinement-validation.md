@@ -1,15 +1,15 @@
- > **Registro histórico:** a implementação em `tools/` e o workflow diário foram retirados da Base. Os comandos abaixo documentam a versão anterior e não executam no estado atual. Consulte a [revisão preservada](https://github.com/PHnsilva/base-de-projetos/blob/0779cefb17de755855eb782db3ab811edc746399/tools/knowledge/README.md). As fichas e resenhas permanecem disponíveis.
+> **Registro histórico:** verificações executadas na estrutura anterior. A rotina foi [encerrada](knowledge-refinement.md) em 12/12/2026. Os comandos abaixo pertencem à [revisão preservada](https://github.com/PHnsilva/Triangulum/tree/e05ba6afa43e75e2a1552831d7a0792c27a912ee); não descrevem ferramentas disponíveis no estado atual.
 
 # Validação do refinamento bibliográfico
 
-Issue de entrega: [#18](https://github.com/PHnsilva/base-de-projetos/issues/18). Verificação iniciada em 26/11 e continuada em **27/11/2026**, horário de Brasília. Base inspecionada: `b156c6d35a19349fecdd5d2a7ac97e51a74ace3e`. O [PR #16](https://github.com/PHnsilva/base-de-projetos/pull/16) foi inventariado e preservado. A licença, instruções, templates de issues, catálogos, resenhas, documentação de biblioteca/arquitetura/Project e ferramentas existentes orientaram o recorte.
+Issue de entrega: [#18](https://github.com/PHnsilva/Triangulum/issues/18). Verificação iniciada em 26/11 e continuada em **27/11/2026**, horário de Brasília. Base inspecionada: `b156c6d35a19349fecdd5d2a7ac97e51a74ace3e`. O [PR #16](https://github.com/PHnsilva/Triangulum/pull/16) foi inventariado e preservado. A licença, instruções, templates de issues, catálogos, resenhas, documentação de arquitetura/Project e ferramentas existentes orientaram o recorte.
 
 ## Testes locais
 
 Windows/PowerShell, Node.js **24.22.3**, Git **2.56.0.windows.4**. Comandos executados:
 
 ```sh
-node --test tools/knowledge/*.test.mjs modelos/exemplos/reservas-de-recursos/codigo/*.test.mjs
+node --test tools/knowledge/*.test.mjs exemplos/reservas-de-recursos/codigo/*.test.mjs
 node tools/knowledge/validate.mjs
 node tools/documentacao/validar.mjs
 git diff --check
@@ -38,7 +38,7 @@ Os documentos operacionais deste refinamento são excluídos do inventário bibl
 
 ## GitHub, segurança e custos
 
-- API confirmou `PHnsilva/base-de-projetos` público, ativo, independente de fork e com `main` como branch padrão; perfil conectado PHnsilva. Nenhuma configuração de faturamento foi alterada.
+- Na verificação de 27/11/2026, a API confirmou `PHnsilva/base-de-projetos` (nome vigente à época; atual `PHnsilva/Triangulum`) público, ativo, independente de fork e com `main` como branch padrão; perfil conectado PHnsilva. Nenhuma configuração de faturamento foi alterada.
 - Regras de cobrança de Actions e condições de acesso do Crossref consultadas em fontes oficiais; execução restrita a runners Linux padrão de repositório público, sem artifacts/cache. [GitHub](https://docs.github.com/en/billing/concepts/product-billing/github-actions) · [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/)
 - Pins das actions oficiais consultados via API em 27/11/2026: checkout v6 `d23441a48e516b6c34aea4fa41551a30e30af803`; setup-node v6 `249970729cb0ef3589644e2896645e5dc5ba9c38`.
 - Rulesets retornaram lista vazia. A leitura da proteção clássica da main retornou 403 por limite do conector; proteção não foi presumida nem alterada.
@@ -48,9 +48,9 @@ Os documentos operacionais deste refinamento são excluídos do inventário bibl
 
 O workflow `Knowledge refinement checks` executa os testes e validadores em Ubuntu/Node 24. Um job separado consulta fontes em modo somente leitura, com token efêmero limitado a leitura, timeout de dois minutos do processo e três minutos do job. Esse smoke check é tolerante à indisponibilidade: o resultado real deve ser lido nos logs/resumo e não inferido de um check verde. Não acessa `KNOWLEDGE_SYNC_TOKEN`.
 
-O PR de implementação contém o resultado do CI correspondente ao commit publicado. As configurações manuais e os critérios de aceite do primeiro PR diário estão no [guia de ativação](knowledge-refinement.md#ativação-pelo-mantenedor-após-integrar-o-pr).
+O PR de implementação contém o resultado do CI correspondente ao commit publicado. As configurações manuais e os critérios de aceite do primeiro PR diário estão no [guia de ativação histórico](https://github.com/PHnsilva/Triangulum/blob/e05ba6afa43e75e2a1552831d7a0792c27a912ee/docs/knowledge-refinement.md#ativação-pelo-mantenedor-após-integrar-o-pr).
 
-**Execução real em nuvem confirmada:** [run 45932234001](https://github.com/PHnsilva/base-de-projetos/actions/runs/45932234001), commit de implementação `4c1867ce89024b7875db23f3a9071f2dc02838a6`, ambos os jobs concluídos com sucesso em 27/11/2026. Ubuntu 24.04.5 e Node 24.22.3; **57 testes, 57 aprovados, zero falhas**, catálogo válido e links locais válidos. Os logs do smoke check registraram: `Knowledge refinement 2026-11-27: 2 substantive changes; mode=dry-run`, um DOI conferido, quatro candidatos examinados e **nenhum warning**. Nenhum PR diário foi publicado. Isso confirma execução e acesso às fontes na infraestrutura hospedada, sem depender do Windows local; publicação por PAT e agendamento após integração continuam pendentes.
+**Execução real em nuvem confirmada:** [run 45932234001](https://github.com/PHnsilva/Triangulum/actions/runs/45932234001), commit de implementação `4c1867ce89024b7875db23f3a9071f2dc02838a6`, ambos os jobs concluídos com sucesso em 27/11/2026. Ubuntu 24.04.5 e Node 24.22.3; **57 testes, 57 aprovados, zero falhas**, catálogo válido e links locais válidos. Os logs do smoke check registraram: `Knowledge refinement 2026-11-27: 2 substantive changes; mode=dry-run`, um DOI conferido, quatro candidatos examinados e **nenhum warning**. Nenhum PR diário foi publicado. Isso confirma execução e acesso às fontes na infraestrutura hospedada, sem depender do Windows local; publicação por PAT e agendamento após integração continuam pendentes.
 
 A issue #18 e o PR #19 foram colocados em **In review** no [Project existente, view Evolução do acervo](https://github.com/users/PHnsilva/projects/13/views/8). Ambos estão atribuídos a PHnsilva. A interface foi usada porque o conector disponível não expõe operações de Projects; nenhuma permissão do quadro foi alterada.
 

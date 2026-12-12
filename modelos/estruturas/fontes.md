@@ -13,7 +13,7 @@ As descrições de vídeo servem para localizar o conteúdo. As regras detalhada
 
 ## Comparação das bases consultadas
 
-| Fonte primária | Critério aproveitado | Limite de aplicação nesta Base |
+| Fonte primária | Critério aproveitado | Limite de aplicação neste acervo |
 | --- | --- | --- |
 | [Microsoft — Common web application architectures](https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures) | Camadas têm responsabilidades e restrições de acesso | Camada lógica e unidade física de implantação são decisões diferentes; exemplo 01 usa uma implantação |
 | [Kamil Grzybek — Modular Monolith with DDD](https://github.com/kgrzybek/modular-monolith-with-ddd) | Comparação com módulos e contratos explícitos em uma implementação pública | O exemplo 02 não copia sua quantidade de projetos, infraestrutura ou DDD tático |
@@ -26,7 +26,7 @@ As descrições de vídeo servem para localizar o conteúdo. As regras detalhada
 | [arc42 — Building block view](https://docs.arc42.org/section-5/) | Relacionar blocos arquiteturais ao código | Opções documentais A e B ligam diagramas a pastas; não impõem todos os capítulos do arc42 |
 | [Diátaxis](https://diataxis.fr/) | Separar tutorial, guia prático, referência e explicação | Opção C atende documentação de uso; visão, requisitos e decisões de engenharia continuam com endereço próprio |
 
-## Decisão para esta Base
+## Decisão para este acervo
 
 A raiz atual usa três entradas: `.github/`, `biblioteca/` e `modelos/`. O critério editorial é separar **consulta** e **adaptação**, preservando a configuração exigida pelo GitHub.
 

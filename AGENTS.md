@@ -1,5 +1,7 @@
 # Guia para pessoas e assistentes de IA
 
+Este é o acervo **▲ Triangulum**, mantido em `PHnsilva/Triangulum`.
+
 Use o escopo aprovado e as instruções do projeto de destino como ponto de partida. Consulte o material do acervo conforme a necessidade.
 
 | Objetivo | Ponto de entrada |
@@ -11,7 +13,7 @@ Use o escopo aprovado e as instruções do projeto de destino como ponto de part
 | Fundamentar uma decisão | [Referências](biblioteca/referencias/README.md) e fontes originais |
 | Verificar exemplos | [Contribuição](CONTRIBUTING.md); ferramenta de diagramas em [PHnsilva/nodiagranm](https://github.com/PHnsilva/nodiagranm) |
 
-Mantenha no máximo quatro pastas na raiz deste acervo, incluindo `.github/`: `biblioteca/`, `modelos/` e `.github/`. A Base não mantém ferramentas executáveis em `tools/`; elas têm repositórios próprios. Consulte os índices antes de criar conteúdo. Esse arranjo organiza a Base; a estrutura de cada projeto de destino deve ser escolhida pelo seu contexto.
+Mantenha no máximo quatro pastas na raiz deste acervo, incluindo `.github/`: `biblioteca/`, `modelos/` e `.github/`. O Triangulum não mantém ferramentas executáveis em `tools/`; elas têm repositórios próprios. Consulte os índices antes de criar conteúdo. Esse arranjo organiza o acervo; a estrutura de cada projeto de destino deve ser escolhida pelo seu contexto.
 
 1. Identifique problema, atores, fronteiras, fase atual, restrições e decisões pendentes.
 2. Escolha artefatos conforme público, risco e custo de manutenção. Use o README para apresentar e navegar. Registre objetivos, escopo e fronteiras no documento de visão quando precisarem de acordo próprio.

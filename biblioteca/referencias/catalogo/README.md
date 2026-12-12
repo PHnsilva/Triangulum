@@ -1,6 +1,6 @@
 # Catálogo bibliográfico estruturado
 
-As fichas JSON deste diretório registram metadados e evidências; não são resenhas nem recomendações científicas automáticas. As fichas existentes permanecem consultáveis; o código e o agendamento da rotina anterior foram retirados da Base. Consulte o [histórico](../../guias/knowledge-refinement.md).
+As fichas JSON deste diretório registram metadados e evidências; não são resenhas nem recomendações científicas automáticas. As fichas existentes permanecem consultáveis; o código e o agendamento da rotina anterior foram retirados do acervo. Consulte o [histórico](../../guias/knowledge-refinement.md).
 
 Cada DOI possui um único arquivo, nomeado pelo SHA-256 de seu identificador normalizado. `origin: existing` indexa uma referência já citada, ligando seus documentos em `locations`. `origin: discovery` indica uma nova candidata à leitura, com sinais de seleção e estado `needs-human-reading`. Uma candidata integrada continua sem leitura crítica comprovada até o mantenedor registrar essa avaliação.
 
