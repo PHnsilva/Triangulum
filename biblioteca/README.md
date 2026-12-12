@@ -6,6 +6,7 @@ Consulte princípios, guias e leituras antes de escolher o que adaptar. Para cop
 | --- | --- |
 | [Guias](guias/README.md) | Início de projeto, acompanhamento e manutenção do acervo |
 | [Arquitetura](arquitetura/README.md) | Decisões por contexto, frontend, backend e atributos de qualidade |
+| [Tecnologias](tecnologias/README.md) | Treze fichas com fontes oficiais, perguntas de seleção, alternativas e limites |
 | [Diagramas](diagramas/README.md) | Catálogo, modelagem de dados e exemplos complementares |
 | [Referências](referencias/README.md) | Fontes externas, livros e catálogo bibliográfico |
 | [Resenhas](resenhas/README.md) | Dez leituras autorais em Markdown e PDF |

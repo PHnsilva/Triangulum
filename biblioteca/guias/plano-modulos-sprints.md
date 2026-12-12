@@ -4,6 +4,8 @@
 
 ## Prioridade e situação real
 
+Esta revisão já acrescenta [treze fichas de decisão tecnológica](../tecnologias/README.md) e [quatro perfis baseados em convenções oficiais](../../modelos/estruturas/convencoes-oficiais.md), conferidos documentalmente. Isso é conteúdo revisável entregue na branch; não equivale à conclusão das sprints nem à homologação das stacks em execução.
+
 **Prioridade própria: catálogo de estruturas de pastas (T01 e T07).** Existem nove opções iniciais no [catálogo atual](../../modelos/estruturas/README.md); a meta de 24–30 perfis completos ainda é planejada, não entregue por este PR. Em paralelo, T02 define as perguntas e a qualidade técnica das decisões. Organização interna do Triangulum é suporte editorial e não substitui essas entregas.
 
 Módulos são assuntos permanentes de referência. Sprints T01–T10 são rodadas sem datas, duração ou prazo final. Não representam desenvolvimento de um produto de reservas nem adoção formal de Scrum. As sprints didáticas S1–S4 continuam independentes. As três pastas atuais permanecem como contêineres; a seleção de uma árvore para outro repositório depende de seu contexto.

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "kind": "technology-decision-index",
+  "checkedAt": "2026-12-12",
+  "verification": "official-documentation-reviewed; no-runtime-benchmark",
+  "entries": [
+    {
+      "id": "TEC-SQLITE",
+      "name": "SQLite",
+      "category": "persistência embarcada",
+      "document": "catalogo.md",
+      "anchor": "tec-sqlite",
+      "sources": [
+        "https://www.sqlite.org/whentouse.html"
+      ]
+    },
+    {
+      "id": "TEC-POSTGRESQL",
+      "name": "PostgreSQL",
+      "category": "persistência relacional",
+      "document": "catalogo.md",
+      "anchor": "tec-postgresql",
+      "sources": [
+        "https://www.postgresql.org/docs/current/tutorial-transactions.html"
+      ]
+    },
+    {
+      "id": "TEC-MYSQL",
+      "name": "MySQL com InnoDB",
+      "category": "persistência relacional",
+      "document": "catalogo.md",
+      "anchor": "tec-mysql",
+      "sources": [
+        "https://dev.mysql.com/doc/refman/8.4/en/innodb-introduction.html"
+      ]
+    },
+    {
+      "id": "TEC-CASSANDRA",
+      "name": "Apache Cassandra",
+      "category": "persistência orientada a consultas",
+      "document": "catalogo.md",
+      "anchor": "tec-cassandra",
+      "sources": [
+        "https://cassandra.apache.org/doc/latest/cassandra/developing/data-modeling/intro.html"
+      ]
+    },
+    {
+      "id": "TEC-MONGODB",
+      "name": "MongoDB",
+      "category": "persistência documental",
+      "document": "catalogo.md",
+      "anchor": "tec-mongodb",
+      "sources": [
+        "https://www.mongodb.com/docs/manual/data-modeling/"
+      ]
+    },
+    {
+      "id": "TEC-REDIS",
+      "name": "Redis",
+      "category": "cache e estruturas de dados",
+      "document": "catalogo.md",
+      "anchor": "tec-redis",
+      "sources": [
+        "https://redis.io/docs/latest/develop/data-types/",
+        "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside"
+      ]
+    },
+    {
+      "id": "TEC-RABBITMQ",
+      "name": "RabbitMQ",
+      "category": "mensageria",
+      "document": "catalogo.md",
+      "anchor": "tec-rabbitmq",
+      "sources": [
+        "https://www.rabbitmq.com/docs/quorum-queues"
+      ]
+    },
+    {
+      "id": "TEC-REACT",
+      "name": "React",
+      "category": "interface por componentes",
+      "document": "catalogo.md",
+      "anchor": "tec-react",
+      "sources": [
+        "https://react.dev/learn/thinking-in-react"
+      ]
+    },
+    {
+      "id": "TEC-VUE",
+      "name": "Vue",
+      "category": "interface progressiva",
+      "document": "catalogo.md",
+      "anchor": "tec-vue",
+      "sources": [
+        "https://vuejs.org/guide/introduction.html"
+      ]
+    },
+    {
+      "id": "TEC-FASTAPI",
+      "name": "FastAPI",
+      "category": "API HTTP em Python",
+      "document": "catalogo.md",
+      "anchor": "tec-fastapi",
+      "sources": [
+        "https://fastapi.tiangolo.com/features/"
+      ]
+    },
+    {
+      "id": "TEC-DJANGO",
+      "name": "Django",
+      "category": "aplicação web integrada em Python",
+      "document": "catalogo.md",
+      "anchor": "tec-django",
+      "sources": [
+        "https://www.djangoproject.com/start/overview/"
+      ]
+    },
+    {
+      "id": "TEC-DOCKER",
+      "name": "Contêineres com Docker",
+      "category": "empacotamento e execução",
+      "document": "catalogo.md",
+      "anchor": "tec-docker",
+      "sources": [
+        "https://docs.docker.com/learn/content/what-is-a-container/"
+      ]
+    },
+    {
+      "id": "TEC-OTEL",
+      "name": "OpenTelemetry",
+      "category": "instrumentação e telemetria",
+      "document": "catalogo.md",
+      "anchor": "tec-otel",
+      "sources": [
+        "https://opentelemetry.io/docs/what-is-opentelemetry/"
+      ]
+    }
+  ]
+}

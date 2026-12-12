@@ -14,6 +14,7 @@ A proposta de evolução prioriza um catálogo de estruturas de pastas por conte
 
 | Quero | Percurso |
 | --- | --- |
+| Consultar conteúdo técnico já conferido em fontes oficiais | [Treze fichas de tecnologias](biblioteca/tecnologias/README.md) · [Quatro convenções de pastas](modelos/estruturas/convencoes-oficiais.md) |
 | Planejar a evolução do Triangulum | [Módulos e sprints](biblioteca/guias/plano-modulos-sprints.md) · [PDF](biblioteca/guias/plano-modulos-sprints.pdf) |
 | Conhecer as quatro ferramentas de documentação e organização | [Catálogo inicial e limites](biblioteca/guias/catalogo-ferramentas.md) |
 | Escolher como organizar código e documentação | [Estruturas por contexto](modelos/estruturas/README.md) |

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "kind": "official-layout-reference-index",
+  "checkedAt": "2026-12-12",
+  "verification": "documentary-only",
+  "profiles": [
+    {
+      "id": "EST-NEXT-APP",
+      "name": "Next.js — App Router",
+      "document": "convencoes-oficiais.md",
+      "sources": [
+        "https://nextjs.org/docs/app/getting-started/project-structure",
+        "https://github.com/vercel/next.js/tree/canary/examples/hello-world"
+      ],
+      "tree": [
+        "package.json",
+        "next.config.ts",
+        "tsconfig.json",
+        "app/",
+        "  layout.tsx",
+        "  page.tsx"
+      ]
+    },
+    {
+      "id": "EST-SVELTEKIT",
+      "name": "SvelteKit 3 — rotas e módulos",
+      "document": "convencoes-oficiais.md",
+      "sources": [
+        "https://svelte.dev/docs/kit/project-structure",
+        "https://github.com/sveltejs/kit/tree/main/playgrounds/basic"
+      ],
+      "tree": [
+        "package.json",
+        "vite.config.js",
+        "src/",
+        "  app.html",
+        "  routes/",
+        "    +page.svelte",
+        "  lib/",
+        "static/"
+      ]
+    },
+    {
+      "id": "EST-PYPA-SRC",
+      "name": "Python — src layout",
+      "document": "convencoes-oficiais.md",
+      "sources": [
+        "https://packaging.python.org/en/latest/discussions/src-layout-vs-flat-layout/",
+        "https://github.com/pypa/sampleproject/tree/main/src"
+      ],
+      "tree": [
+        "pyproject.toml",
+        "README.md",
+        "src/",
+        "  meu_pacote/",
+        "    __init__.py",
+        "tests/",
+        "  test_exemplo.py"
+      ]
+    },
+    {
+      "id": "EST-CARGO",
+      "name": "Rust/Cargo — pacote",
+      "document": "convencoes-oficiais.md",
+      "sources": [
+        "https://doc.rust-lang.org/cargo/guide/project-layout.html",
+        "https://doc.rust-lang.org/cargo/guide/creating-a-new-project.html"
+      ],
+      "tree": [
+        "Cargo.toml",
+        "src/",
+        "  main.rs     # binario, se houver",
+        "  lib.rs      # biblioteca, se houver",
+        "tests/        # integracao, se necessaria",
+        "examples/     # opcionais",
+        "benches/      # opcionais"
+      ]
+    }
+  ]
+}

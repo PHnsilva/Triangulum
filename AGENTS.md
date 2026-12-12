@@ -10,6 +10,8 @@ Consulte a [finalidade da base](biblioteca/guias/base-referencias.md) e o [plano
 
 | Objetivo | Ponto de entrada |
 | --- | --- |
+| Comparar tecnologias com fontes e cautelas | [Catálogo por necessidade](biblioteca/tecnologias/README.md) e [índice estruturado](biblioteca/tecnologias/indice.json) |
+| Preservar convenções nativas de pastas | [Perfis documentados pelos mantenedores](modelos/estruturas/convencoes-oficiais.md); diferencie essas convenções de escolhas de domínio |
 | Organizar pastas | [Estruturas por contexto](modelos/estruturas/README.md) e [organização documental](modelos/estruturas/documentacao/README.md) |
 | Planejar | [Guia de início](biblioteca/guias/iniciar-projeto.md) e [modelos](modelos/documentacao/projeto/README.md) |
 | Comparar abordagens | [Arquitetura](biblioteca/arquitetura/README.md) e [diagramas](biblioteca/diagramas/README.md) |

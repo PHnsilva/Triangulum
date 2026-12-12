@@ -12,6 +12,8 @@ Comece com uma situação que tenha consequência observável. Uma decisão pode
 
 ## Como fechar uma decisão
 
+Use o [catálogo de tecnologias por necessidade](../tecnologias/README.md) para comparar candidatos. Ele não determina a arquitetura nem replica o catálogo de ícones do Nodiagranm.
+
 1. Registre jornada, contexto, restrições e [RAS do caso](../../modelos/exemplos/reservas-de-recursos/especificacao.md#requisitos-arquiteturalmente-significativos-ras).
 2. Compare ao menos a solução mais simples disponível e a opção que trata a restrição. Identifique como dados, falhas e operação mudariam.
 3. Use critérios observáveis, como os [atributos de qualidade](atributos-de-qualidade.md). Rode uma prova curta quando a evidência estiver faltando.
