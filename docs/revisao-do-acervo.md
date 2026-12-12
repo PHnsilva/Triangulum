@@ -14,7 +14,7 @@
 
 Validação em Windows, em 22/11/2026, com Node.js 24.22.3.
 
-A [issue #17](https://github.com/PHnsilva/base-de-projetos/issues/17) concentra o aceite desta entrega. A mudança está no [PR #16](https://github.com/PHnsilva/base-de-projetos/pull/16), aberto para revisão do mantenedor.
+A [issue #17](https://github.com/PHnsilva/Triangulum/issues/17) concentra o aceite desta entrega. A mudança está no [PR #16](https://github.com/PHnsilva/Triangulum/pull/16), aberto para revisão do mantenedor.
 
 | Área | Método e resultado |
 | --- | --- |

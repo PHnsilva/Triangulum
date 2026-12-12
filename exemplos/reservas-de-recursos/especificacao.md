@@ -88,13 +88,13 @@ Proposta com frontend web, um único backend modular e armazenamento relacional.
 
 | Requisito | Caso | Testes | Issue didática |
 | --- | --- | --- | --- |
-| RF-01 | UC-01 | CT-01, CT-02, CT-08 | [#5](https://github.com/PHnsilva/base-de-projetos/issues/5) |
-| RF-02 | UC-02 | CT-03, CT-05, CT-09 | [#3 · Documentação da decisão](https://github.com/PHnsilva/base-de-projetos/issues/3) |
-| RF-03 | UC-02 | CT-04, CT-06 | [#4](https://github.com/PHnsilva/base-de-projetos/issues/4) |
-| RF-04 | UC-03 | CT-07 | [#8](https://github.com/PHnsilva/base-de-projetos/issues/8) |
-| RNF-01 | UC-01 e UC-02 | CT-05, CT-08, CT-09 | [#3](https://github.com/PHnsilva/base-de-projetos/issues/3) |
+| RF-01 | UC-01 | CT-01, CT-02, CT-08 | [#5](https://github.com/PHnsilva/Triangulum/issues/5) |
+| RF-02 | UC-02 | CT-03, CT-05, CT-09 | [#3 · Documentação da decisão](https://github.com/PHnsilva/Triangulum/issues/3) |
+| RF-03 | UC-02 | CT-04, CT-06 | [#4](https://github.com/PHnsilva/Triangulum/issues/4) |
+| RF-04 | UC-03 | CT-07 | [#8](https://github.com/PHnsilva/Triangulum/issues/8) |
+| RNF-01 | UC-01 e UC-02 | CT-05, CT-08, CT-09 | [#3](https://github.com/PHnsilva/Triangulum/issues/3) |
 
-A [#2](https://github.com/PHnsilva/base-de-projetos/issues/2) investiga integração de agenda fora do MVP.
+A [#2](https://github.com/PHnsilva/Triangulum/issues/2) investiga integração de agenda fora do MVP.
 
 ## Plano de testes
 

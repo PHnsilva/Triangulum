@@ -6,7 +6,7 @@ import { applyPlan, buildPlan } from "./configurar.mjs";
 const seed = JSON.parse(readFileSync(new URL("./reservas.json", import.meta.url)));
 const plan = buildPlan(seed, "2027-01-11");
 const project = "users/PHnsilva/projectsV2/13";
-const repo = "repos/PHnsilva/base-de-projetos";
+const repo = "repos/PHnsilva/Triangulum";
 
 function mockGitHub(login = "PHnsilva") {
   const fields = [{ id: 1, name: "Status", data_type: "single_select", options: [

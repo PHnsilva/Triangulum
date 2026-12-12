@@ -12,7 +12,7 @@ Esta atualização substitui os trechos históricos abaixo que dizem não regist
 
 
 
-Entrega da [issue #18](https://github.com/PHnsilva/base-de-projetos/issues/18). A rotina propõe mudanças bibliográficas verificáveis em PRs e preserva a revisão, aprovação e integração exclusivamente com o mantenedor. Executa em GitHub Actions com o computador desligado, sem ChatGPT/Codex abertos e sem IA durante as execuções.
+Entrega da [issue #18](https://github.com/PHnsilva/Triangulum/issues/18). A rotina propõe mudanças bibliográficas verificáveis em PRs e preserva a revisão, aprovação e integração exclusivamente com o mantenedor. Executa em GitHub Actions com o computador desligado, sem ChatGPT/Codex abertos e sem IA durante as execuções.
 
 ## Requisitos e recorte aceito
 
@@ -93,16 +93,16 @@ Metadados Crossref são reutilizáveis conforme seus termos; abstracts podem ter
 
 1. Revise e integre o PR de implementação na `main`. Nenhuma integração é realizada pela automação. Os agendamentos só funcionam com o arquivo na branch padrão.
 2. Abra [criar fine-grained PAT](https://github.com/settings/personal-access-tokens/new). Configure:
-   - **Token name:** `base-de-projetos-knowledge-sync`.
+   - **Token name:** `triangulum-knowledge-sync`.
    - **Resource owner:** `PHnsilva`.
    - **Expiration:** 90 dias, ou prazo menor conforme sua política. Agende a renovação no seu processo de revisão; expiração interrompe publicação, sem fallback para bot.
-   - **Repository access:** Only select repositories → `PHnsilva/base-de-projetos`.
+   - **Repository access:** Only select repositories → `PHnsilva/Triangulum`.
    - **Repository permissions:** Contents → Read and write; Pull requests → Read and write; Metadata → Read-only (automático). Demais permissões: No access; nenhuma Account permission.
    - **Generate token.** Copie o valor diretamente para o Secret abaixo; nunca o envie pelo chat, issue, log ou arquivo versionado. [Documentação dos PATs](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)
-3. Em [Actions Secrets do repositório](https://github.com/PHnsilva/base-de-projetos/settings/secrets/actions), escolha **New repository secret**: Name = `KNOWLEDGE_SYNC_TOKEN`; Secret = o valor gerado. Salve.
-4. Em [Actions Variables](https://github.com/PHnsilva/base-de-projetos/settings/variables/actions), crie **New repository variable**: Name = `KNOWLEDGE_REFINEMENT_ENABLED`; Value = `true`. Essa chave habilita o agendamento; antes disso, ele é ignorado. Use `false` para suspender novas execuções programadas. Não é necessário divulgar ou enviar o token ao Codex.
-5. Confira [Settings → Actions → General](https://github.com/PHnsilva/base-de-projetos/settings/actions): Actions permitidas e actions oficiais de checkout/setup-node autorizadas. Mantenha permissões padrão do `GITHUB_TOKEN` em leitura. A opção “Allow GitHub Actions to create and approve pull requests” **não precisa ser habilitada** para o PAT; nenhuma aprovação será feita.
-6. Abra [Daily knowledge refinement](https://github.com/PHnsilva/base-de-projetos/actions/workflows/daily-knowledge-refinement.yml) → **Run workflow** → branch `main` → `publish` desmarcado. Confira resumo e logs. Depois execute novamente com `publish` marcado para validar a publicação real de uma melhoria, caso exista.
+3. Em [Actions Secrets do repositório](https://github.com/PHnsilva/Triangulum/settings/secrets/actions), escolha **New repository secret**: Name = `KNOWLEDGE_SYNC_TOKEN`; Secret = o valor gerado. Salve.
+4. Em [Actions Variables](https://github.com/PHnsilva/Triangulum/settings/variables/actions), crie **New repository variable**: Name = `KNOWLEDGE_REFINEMENT_ENABLED`; Value = `true`. Essa chave habilita o agendamento; antes disso, ele é ignorado. Use `false` para suspender novas execuções programadas. Não é necessário divulgar ou enviar o token ao Codex.
+5. Confira [Settings → Actions → General](https://github.com/PHnsilva/Triangulum/settings/actions): Actions permitidas e actions oficiais de checkout/setup-node autorizadas. Mantenha permissões padrão do `GITHUB_TOKEN` em leitura. A opção “Allow GitHub Actions to create and approve pull requests” **não precisa ser habilitada** para o PAT; nenhuma aprovação será feita.
+6. Abra [Daily knowledge refinement](https://github.com/PHnsilva/Triangulum/actions/workflows/daily-knowledge-refinement.yml) → **Run workflow** → branch `main` → `publish` desmarcado. Confira resumo e logs. Depois execute novamente com `publish` marcado para validar a publicação real de uma melhoria, caso exista.
 7. No primeiro PR real, confira `author: PHnsilva`, prefixo da branch, `[automated]`, fontes e diff útil. O sucesso desse teste e a atribuição real do PR dependem do PAT; os testes simulados não os substituem.
 
 Para contribuir no perfil, o **autor autenticado do PR** deve ser PHnsilva; assignee e autor do commit, isoladamente, não resolvem essa exigência. Abrir PR em repositório independente pode contar antes do merge. Commits em branch de trabalho só contam quando satisfazem os critérios de branches do GitHub. A rotina não garante sequência diária: pode não haver melhoria legítima, ocorrer atraso/queda de agendamento, indisponibilidade, expiração do token ou desativação após 60 dias sem atividade. Horários escolhidos ficam no mesmo dia em UTC e Brasília; atrasos ainda podem atravessar a data. [Critérios de contribuições](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference) · [Limitações do agendamento](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
