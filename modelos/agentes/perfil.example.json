@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "kind": "capability-profile-example",
+  "status": "proposal",
+  "reference": {
+    "repository": "https://github.com/PHnsilva/Triangulum",
+    "entrypoint": "INICIAR-AGENTE.md",
+    "revision": "resolve-and-record-before-use"
+  },
+  "environment": {
+    "surface": "discover",
+    "operatingSystem": "discover",
+    "account": "confirm",
+    "workspace": "confirm",
+    "targetRepository": "confirm"
+  },
+  "capabilities": [
+    {"id": "git", "verify": "version, identity, target-read"},
+    {"id": "github-connector", "verify": "account, repository-access, supported-actions"},
+    {"id": "github-cli", "verify": "installation, secure-authentication, target-read", "when": "needed"},
+    {"id": "github-projects", "verify": "required-project-access", "when": "needed"},
+    {"id": "nodiagranm", "verify": "authorized-source, revision, supported-notation", "when": "diagrams"},
+    {"id": "draftus", "verify": "authorized-source, revision, preview-capability", "when": "backlog"},
+    {"id": "dodocx", "verify": "authorized-source, revision, validated-formats", "when": "documentation"},
+    {"id": "prototypa", "verify": "authorized-source, revision, validated-wireframes", "when": "wireframes"}
+  ],
+  "rules": {
+    "copyCredentials": false,
+    "disableSecurityControls": false,
+    "allowAdditionalCharges": false,
+    "askForMissingMaterialAccess": true,
+    "independentToolProcesses": true
+  }
+}

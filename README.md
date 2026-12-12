@@ -1,17 +1,21 @@
 # ▲ Triangulum
 
-Triangulum é um acervo brasileiro de engenharia de software para transformar uma ideia em escopo, decisões de arquitetura e entregas verificáveis. Reúne modelos, um projeto fictício com código e diagramas, leituras para estudantes, equipes e assistentes de IA.
+Triangulum é uma base de referências curadas, catálogos de decisão e modelos adaptáveis para humanos e agentes conceberem e organizarem outros repositórios. Ajuda a esclarecer o escopo com o responsável, comparar arquitetura e tecnologias, escolher estruturas de pastas e orientar documentação e backlog.
 
 [Começar](#comece-por-aqui) · [Exemplo](#exemplo-de-ponta-a-ponta) · [Estrutura](#estrutura) · [Executar](#executar-e-verificar) · [Contribuir](#contribuir) · [Autoria](#autoria) · [Licença](#licença)
 
+## Configurar um agente em outro ambiente
+
+Se estiver em outro computador, conta ou workspace, peça ao agente para ler [INICIAR-AGENTE.md](INICIAR-AGENTE.md). A entrada orienta a descoberta de ferramentas, identidade e permissões, com exemplos adaptáveis para Codex local e Cloud. A configuração exata do perfil e o teste de portabilidade serão refinados com Pedro.
+
 ## Comece por aqui
 
-A organização do próprio acervo está no [plano de 15 módulos e 10 sprints sem datas](biblioteca/guias/plano-modulos-sprints.md). Comece pela revisão do mapa e da navegação (T01), seguida de regras, requisitos e RAS (T02). O plano identifica conteúdo existente, lacunas e critérios para Pedro revisar antes da execução.
+A proposta de evolução prioriza um catálogo de estruturas de pastas por contexto e um roteiro para descobrir o escopo dos projetos consumidores. Consulte a [avaliação da solução](biblioteca/guias/base-referencias.md) e o [plano corrigido de módulos e sprints sem datas](biblioteca/guias/plano-modulos-sprints.md).
 
 | Quero | Percurso |
 | --- | --- |
 | Planejar a evolução do Triangulum | [Módulos e sprints](biblioteca/guias/plano-modulos-sprints.md) · [PDF](biblioteca/guias/plano-modulos-sprints.pdf) |
-| Encontrar ferramentas e avaliar sua adoção | [Catálogo inicial e limites](biblioteca/guias/catalogo-ferramentas.md) |
+| Conhecer as quatro ferramentas de documentação e organização | [Catálogo inicial e limites](biblioteca/guias/catalogo-ferramentas.md) |
 | Escolher como organizar código e documentação | [Estruturas por contexto](modelos/estruturas/README.md) |
 | Iniciar ou revisar um projeto | [Guia de início](biblioteca/guias/iniciar-projeto.md) → [modelos](modelos/documentacao/projeto/README.md) |
 | Fazer uma escolha de arquitetura | [Guia de decisões por cenário](biblioteca/arquitetura/README.md) → [ADR](modelos/documentacao/projeto/adr.md) |

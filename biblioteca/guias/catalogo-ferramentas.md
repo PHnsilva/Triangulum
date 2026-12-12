@@ -1,23 +1,29 @@
-# Catálogo inicial de ferramentas e integrações
+# Quatro ferramentas para documentação e organização
 
-Inventário de fontes públicas para revisão de Pedro, não uma homologação de uso. A consulta do README comprova documentação disponível; não comprova release, licença adequada, instalação local, integração real ou gratuidade de provedores externos. A [sprint T04](https://github.com/PHnsilva/Triangulum/issues/46) deve completar cada ficha antes de recomendá-la.
+Estas são as quatro integrações prioritárias indicadas por Pedro. O Triangulum fornece critérios e fatos genéricos para os projetos consumidores; cada ferramenta mantém código, instalação e contrato no próprio repositório. Não é necessário instalar todas para consultar a base.
 
-| Projeto | Uso possível no acervo | Estado observado no README público | Próximo passo |
-| --- | --- | --- | --- |
-| [Nodiagramn](https://github.com/PHnsilva/Nodiagramn) | Fontes concisas e PNG de diagramas | Main documenta MVP 0.1 de implantação, sem release; a cópia local usada neste plano é 0.2 e tem atividades | Confirmar revisão, licença, nomes de comandos e notações disponíveis; seguir o README da cópia instalada |
-| [SlothEngineer](https://github.com/PHnsilva/SlothEngineer) | Planos e handoffs de especialistas, integração MCP opcional | README distingue planos de implementação e descreve caminho local sem inferência | Conferir comandos e versão atuais; avaliar qualidade e custo da inferência separadamente |
-| [SlothBridge](https://github.com/PHnsilva/SlothBridge) | Exemplo de API e conectores isolados por tenant | README documenta API/worker e testes com respostas simuladas; uso real depende de permissões das plataformas | Revisar licença e contratos; demonstrar com dados fictícios e conferir custos antes de integrações |
-| [SlothSignal](https://github.com/PHnsilva/SlothSignal) | Exemplo de serviço Web Push e isolamento entre aplicativos | README descreve API e dependência de hospedagem/banco; menções a cotas Free são históricas | Conferir licença, implantação, permissões e cotas oficiais atuais; não reutilizar ambiente de outro produto |
-| [SlothGeo](https://github.com/PHnsilva/SlothGeo) | Caso futuro de geometria e dados especializados | README declara planejamento, sem API implementada | Referência de preparação; não oferecer instalação como ferramenta funcional |
-| [Sofiee](https://github.com/PHnsilva/Sofiee) | Caso de produto consumidor de agentes e interfaces | README contém planos e descrição anterior de MVP | Usar como candidato a estudo, após conciliar o estado atual; não tratar o produto como dependência universal |
+## Nodiagranm — diagramas
 
-## Ficha obrigatória antes de indicar uso
+[Repositório público](https://github.com/PHnsilva/Nodiagramn). Entrada: elementos, relações e rótulos coerentes com o escopo. Saída: PNG e fonte editável. A main consultada documenta MVP 0.1 de implantação; a instalação local documenta 0.2 com atividades/casos de uso. Essa diferença não comprova release pública da versão local. Seguir o README da revisão utilizada e inspecionar o resultado com os stakeholders.
 
-- Problema atendido, módulo do Triangulum, quando usar e quando escolher uma alternativa.
-- Repositório canônico, mantenedor, licença, versão/revisão e estado: planejado, desenvolvimento, publicado ou validado.
-- Pré-requisitos, instalação conforme README dono, entradas/saídas e exemplo mínimo com dados fictícios.
-- Permissões, credenciais, dependências, limitações e procedimento de remoção ou recuperação.
-- Custo separado de código, execução local, hospedagem e APIs; fonte oficial, data de conferência e caminho gratuito quando disponível.
-- Evidência de execução e pendências. Um README público não garante permissão irrestrita de uso ou distribuição.
+## Draftus — GitHub Projects e issues
 
-Ferramentas ainda privadas serão avaliadas por Pedro antes de divulgação. O organizador já possui um [exemplo declarativo](exemplo-organizador.md); seus dados públicos não tornam o código privado instalável. A relação é extensível: acrescentar ferramentas por utilidade demonstrada, mantendo código e instruções de instalação no repositório dono. Nenhum projeto deve ser obrigado a instalar todas as ferramentas.
+Repositório privado do mantenedor; nome atual confirmado na cópia local, com comandos ghpo e marcadores antigos preservados. A main remota ainda apresenta um README mínimo sob o nome anterior. A cópia local documenta MVP, integração e medições com resultados variáveis; isso não comprova prontidão de distribuição nem economia universal. Entrada: escopo e entregas acordadas, vínculos e alvo autorizado. Saída: plano/preview e alterações autorizadas no backlog. O [exemplo público do Triangulum](exemplo-organizador.md) contém dados, não o código privado da ferramenta.
+
+## Dodocx — documentação
+
+Repositório privado; o README remoto ainda usa docuforma, enquanto a cópia local usa Dodocx e a declara em desenvolvimento para documentação Markdown, DOCX, PDF, HTML e outros formatos. Entrada desejada: fatos, requisitos e decisões confirmados; saída desejada: documentos editáveis e exportações consistentes. Esses são os objetivos do contrato; geração, revisão e preservação de IDs precisam de validação funcional antes de integrar.
+
+## Prototypa — protótipos e wireframes
+
+Repositório privado localizado, sem implementação confirmada pela consulta. Existe uma cópia local tramaframe cujo README descreve requisitos/fluxos para wireframes, mas não foi confirmada sua correspondência com Prototypa. Não tratar os nomes como equivalentes sem decisão de Pedro. Entrada desejada: jornadas, estados, fluxos e restrições; saída desejada: wireframes e fonte revisável. O contrato e a prontidão permanecem pendentes.
+
+## Contrato comum a validar
+
+- Revisão e capacidade disponível; licença, instalação e acesso, sem divulgar código ou credenciais privadas.
+- IDs estáveis para escopo, regras, UC, RF/RNF/RAS, decisões, entregas e evidências; cada artefato deve apontar ao fato de origem.
+- Separar dados aceitos, hipóteses e alterações propostas; preview antes de escritas externas quando pertinente.
+- Custo de software, execução local, hospedagem e APIs verificado no momento do uso; metadados antigos não garantem custo zero.
+- Resultado reproduzível, limites, falhas e percurso manual equivalente quando a tool estiver indisponível.
+
+As demais ferramentas e produtos citados anteriormente deixam de compor o núcleo desta proposta. Poderão ser referências opcionais se resolverem um caso concreto; não são dependências da base. O planejamento detalhado está nas sprints T05/T06 e a evidência de benefício será avaliada em T09.

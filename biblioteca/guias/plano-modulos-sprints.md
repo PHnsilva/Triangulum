@@ -1,292 +1,278 @@
-# Plano de módulos e sprints do Triangulum
+# Triangulum: base de referência para outros repositórios
 
-Proposta para revisão de Pedro. Base inspecionada: revisão 42a9c8d; planejamento ligado à [issue #42](https://github.com/PHnsilva/Triangulum/issues/42). O objetivo é tornar o acervo uma base generalista de engenharia, adaptável a produtos, bibliotecas, APIs, CLIs, integrações e projetos de dados, sem impor um framework ou fornecedor.
+**Proposta corrigida para revisão de Pedro.** O Triangulum apoia humanos e agentes a descobrir o escopo, comparar decisões e organizar projetos consumidores. Seus catálogos contêm critérios e modelos adaptáveis. Os requisitos, as regras e a arquitetura resultantes pertencem ao projeto de destino. Referência de planejamento: [#42](https://github.com/PHnsilva/Triangulum/issues/42).
 
-**Começar por T01 e T02.** Primeiro tornar o material localizável e definir suas responsabilidades; depois garantir que regras, requisitos e RAS sustentem as decisões. A implantação dos módulos ainda é trabalho planejado, a ser executado por Pedro em PRs focados.
+## Prioridade e situação real
 
-## Como usar este plano
+**Prioridade própria: catálogo de estruturas de pastas (T01 e T07).** Existem nove opções iniciais no [catálogo atual](../../modelos/estruturas/README.md); a meta de 24–30 perfis completos ainda é planejada, não entregue por este PR. Em paralelo, T02 define as perguntas e a qualidade técnica das decisões. Organização interna do Triangulum é suporte editorial e não substitui essas entregas.
 
-Módulos são áreas permanentes de conhecimento. Sprints T01–T10 são rodadas ordenadas por entrega, **sem datas, timebox, estimativa de duração ou prazo final**; o termo sprint é usado no sentido solicitado pelo mantenedor, sem declarar adoção formal de Scrum. A ordem pode ser revista por evidência. As sprints S1–S4 do caso fictício de reservas permanecem independentes.
+Módulos são assuntos permanentes de referência. Sprints T01–T10 são rodadas sem datas, duração ou prazo final. Não representam desenvolvimento de um produto de reservas nem adoção formal de Scrum. As sprints didáticas S1–S4 continuam independentes. As três pastas atuais permanecem como contêineres; a seleção de uma árvore para outro repositório depende de seu contexto.
 
-As três pastas atuais continuam sendo os contêineres editoriais: biblioteca/ para consulta, modelos/ para adaptação e .github/ para configuração do GitHub. T01 decidirá onde cada módulo aparecerá dentro delas. Não criar pastas por sprint, duplicar uma fonte em vários módulos ou copiar ferramentas para dentro do acervo. Um módulo pode ser um índice que encaminha para os artefatos donos da informação.
+O [escopo e a avaliação da solução](base-referencias.md) detalham perguntas, tipos de ficha, opções de implementação, limites das alegações de economia e o papel das quatro ferramentas. [PDF desse documento](base-referencias.pdf).
 
-## Diagnóstico do material atual
+## Módulos de referência
 
-A navegação atual separa consulta e adaptação, mas frontend/backend estão em arquitetura, regras e requisitos estão misturados entre templates e reservas, e não existe catálogo único de tecnologias ou ferramentas. Há nove estruturas de código e quatro organizações documentais. O único exemplo completo é fictício e só suas funções puras de domínio são executáveis; isso não demonstra uma API, interface ou banco integrado. Há oito testes do domínio e dez PDFs de resenhas preservados. A rotina diária de PRs foi retirada: novas fontes devem responder a lacunas e decisões concretas.
-
-## Módulos permanentes
-
-Cada linha identifica escopo, ponto de partida real e lacuna; não declara cobertura concluída.
+Cada módulo ensina como decidir e registrar informações do projeto consumidor. O material existente é um ponto de partida, não cobertura concluída.
 
 ### M01 — Produto, domínio e requisitos
 
 Problema, atores, casos de uso, regras de negócio, RF, RNF, restrições, RAS e rastreabilidade.
 
-**Hoje:** [material existente](../../modelos/documentacao/projeto/especificacao.md). **A organizar:** Falta um percurso generalista com exemplos de RAS além de reservas e regras com origem, exceções e aceite.
+**Ponto de partida:** [material atual](../../modelos/documentacao/projeto/especificacao.md). **Lacuna:** Falta um percurso generalista com exemplos de RAS além de reservas e regras com origem, exceções e aceite.
 
 ### M02 — Organização do projeto
 
 Backlog, prioridades, dependências, riscos, issues, revisões, contribuição e planejamento por entrega.
 
-**Hoje:** [material existente](../../biblioteca/guias/github-project.md). **A organizar:** O guia está fortemente ligado ao Project didático; falta separar manutenção real de demonstração.
+**Ponto de partida:** [material atual](../../biblioteca/guias/github-project.md). **Lacuna:** O guia está fortemente ligado ao Project didático; falta separar manutenção real de demonstração.
 
 ### M03 — Documentação de engenharia
 
 Visão, especificação, ADR, contratos, diagramas, guias de uso e operação; fonte única por informação.
 
-**Hoje:** [material existente](../../modelos/documentacao/projeto/README.md). **A organizar:** Há templates e opções documentais; falta um índice por necessidade e critério de preenchimento suficiente.
+**Ponto de partida:** [material atual](../../modelos/documentacao/projeto/README.md). **Lacuna:** Há templates e opções documentais; falta um índice por necessidade e critério de preenchimento suficiente.
 
 ### M04 — Arquitetura de software
 
 Contexto, decomposição, dependências, implantação e evolução: camadas, modular, hexagonal, fatias, orientada a eventos, serviços e sistemas distribuídos.
 
-**Hoje:** [material existente](../../biblioteca/arquitetura/README.md). **A organizar:** Ampliar os cenários e trade-offs; distinguir organização do código, estilo arquitetural e topologia de execução.
+**Ponto de partida:** [material atual](../../biblioteca/arquitetura/README.md). **Lacuna:** Ampliar os cenários e trade-offs; distinguir organização do código, estilo arquitetural e topologia de execução.
 
 ### M05 — Tecnologias e decisões de stack
 
 Linguagens, runtimes, frameworks, bancos, mensageria e hospedagem por contexto, compatibilidade, custo e manutenção.
 
-**Hoje:** [material existente](../../biblioteca/arquitetura/atributos-de-qualidade.md). **A organizar:** Falta matriz de comparação por requisito; evitar eleger uma stack obrigatória para todo projeto.
+**Ponto de partida:** [material atual](../../biblioteca/arquitetura/atributos-de-qualidade.md). **Lacuna:** Falta matriz de comparação por requisito; evitar eleger uma stack obrigatória para todo projeto.
 
 ### M06 — Estrutura e governança do repositório
 
 Pastas, monorepo/multirepo, limites, ownership, convenções, licenças, versionamento e instruções para agentes.
 
-**Hoje:** [material existente](../../modelos/estruturas/README.md). **A organizar:** Existem nove estruturas; falta decidir a taxonomia do próprio acervo e a migração sem duplicação.
+**Ponto de partida:** [material atual](../../modelos/estruturas/README.md). **Lacuna:** Existem nove estruturas; falta decidir a taxonomia do próprio acervo e a migração sem duplicação.
 
 ### M07 — Catálogo de ferramentas
 
 Ferramentas do mantenedor e externas: finalidade, pré-requisitos, instalação, licença, acesso, custos, estado e exemplo seguro.
 
-**Hoje:** [material existente](../../biblioteca/guias/exemplo-organizador.md). **A organizar:** Não há catálogo único; disponibilidade pública e implementação precisam ser verificadas por ferramenta.
+**Ponto de partida:** [material atual](../../biblioteca/guias/exemplo-organizador.md). **Lacuna:** Não há catálogo único; disponibilidade pública e implementação precisam ser verificadas por ferramenta.
 
 ### M08 — Frontend, UX e acessibilidade
 
 Web, mobile e desktop quando pertinentes; jornadas, design system, estado, renderização, formulários, desempenho e acessibilidade.
 
-**Hoje:** [material existente](../../biblioteca/arquitetura/frontend.md). **A organizar:** O guia cobre decisões iniciais; faltam percursos e exemplos de interfaces por contexto.
+**Ponto de partida:** [material atual](../../biblioteca/arquitetura/frontend.md). **Lacuna:** O guia cobre decisões iniciais; faltam percursos e exemplos de interfaces por contexto.
 
 ### M09 — Backend e integrações
 
 Domínio e aplicação, APIs, contratos, autenticação, autorização, tarefas, filas, idempotência e compatibilidade.
 
-**Hoje:** [material existente](../../biblioteca/arquitetura/backend-servicos.md). **A organizar:** Faltam exemplos de contratos e erros, integrações substituíveis e prova de concorrência com persistência real.
+**Ponto de partida:** [material atual](../../biblioteca/arquitetura/backend-servicos.md). **Lacuna:** Faltam exemplos de contratos e erros, integrações substituíveis e prova de concorrência com persistência real.
 
 ### M10 — Dados e persistência
 
 Modelagem, invariantes, transações, migrações, índices, cache, ciclo de vida e consistência entre componentes.
 
-**Hoje:** [material existente](../../biblioteca/diagramas/modelagem-de-dados.md). **A organizar:** Há modelagem documental; falta roteiro de decisão e teste de evolução do esquema.
+**Ponto de partida:** [material atual](../../biblioteca/diagramas/modelagem-de-dados.md). **Lacuna:** Há modelagem documental; falta roteiro de decisão e teste de evolução do esquema.
 
 ### M11 — Segurança e privacidade
 
 Ameaças, abuso, menor privilégio, segredos, dados pessoais, dependências e cadeia de fornecimento.
 
-**Hoje:** [material existente](../../modelos/exemplos/reservas-de-recursos/perfis-de-acesso.md). **A organizar:** Permissões aparecem no exemplo; falta base transversal e critérios por risco.
+**Ponto de partida:** [material atual](../../modelos/exemplos/reservas-de-recursos/perfis-de-acesso.md). **Lacuna:** Permissões aparecem no exemplo; falta base transversal e critérios por risco.
 
 ### M12 — Testes e qualidade
 
 Testes por risco: unidade, contrato, integração, jornada, acessibilidade, desempenho, análise estática e revisão.
 
-**Hoje:** [material existente](../../modelos/documentacao/projeto/plano-testes.md). **A organizar:** Há oito testes de domínio; não são evidência de frontend, API ou banco funcionando.
+**Ponto de partida:** [material atual](../../modelos/documentacao/projeto/plano-testes.md). **Lacuna:** Há oito testes de domínio; não são evidência de frontend, API ou banco funcionando.
 
 ### M13 — Entrega, operação e observabilidade
 
 CI/CD, ambientes, configuração, logs, métricas, SLO, deploy, rollback, backup, restauração e incidentes.
 
-**Hoje:** [material existente](../../modelos/exemplos/reservas-de-recursos/README.md). **A organizar:** Operação é sobretudo planejada; faltam percursos independentes de um provedor e custos verificados.
+**Ponto de partida:** [material atual](../../modelos/exemplos/reservas-de-recursos/README.md). **Lacuna:** Operação é sobretudo planejada; faltam percursos independentes de um provedor e custos verificados.
 
 ### M14 — IA, agentes e automação
 
 Uso opcional de assistentes, MCP, limites de ferramentas, dados não confiáveis, avaliação, orçamento e revisão humana.
 
-**Hoje:** [material existente](../../AGENTS.md). **A organizar:** Há instruções de consulta; falta guia de integração e avaliação que não confunda plano com execução.
+**Ponto de partida:** [material atual](../../AGENTS.md). **Lacuna:** Há instruções de consulta; falta guia de integração e avaliação que não confunda plano com execução.
 
 ### M15 — Exemplos, referências e curadoria
 
 Percursos adaptáveis, resenhas, fontes primárias, licença, evidência, atualização e comparação entre domínios.
 
-**Hoje:** [material existente](../../modelos/exemplos/README.md). **A organizar:** Um único domínio fictício não comprova generalidade; a curadoria deve partir de necessidades concretas.
+**Ponto de partida:** [material atual](../../modelos/exemplos/README.md). **Lacuna:** Um único domínio fictício não comprova generalidade; a curadoria deve partir de necessidades concretas.
 
-## Política comum aos módulos
+### M16 — Configuração e portabilidade de agentes
 
-Cada área terá objetivo, público, pré-requisitos, entradas/saídas, índice, exemplos, referências com limites e pendências. Uma proposta deverá distinguir conteúdo publicado, implementação testada e hipótese. A escolha técnica registra requisitos, alternativas, consequências, compatibilidade, manutenção, licença e custo; disponibilidade de plano gratuito precisa ser verificada no momento do uso. Os guias devem funcionar com conceitos gerais e oferecer variantes de stack apenas onde houver motivo.
+Preparação reproduzível de Codex local, Codex Cloud e outros agentes em computadores, contas e workspaces distintos. Entrada: [INICIAR-AGENTE.md](../../INICIAR-AGENTE.md), [guia](configurar-agentes.md), modelo global e perfil de capacidades. A configuração exata será refinada; portabilidade ainda requer teste em outro ambiente. O guia não transfere credenciais nem acessos.
 
-RAS significa **requisito arquiteturalmente significativo**: não é sinônimo de todo RNF. Registrar origem, cenário, estímulo, ambiente, resposta, medida, decisão afetada e forma de verificar. Regra → requisito → RAS → ADR → teste deve ser rastreável, sem forçar todos os requisitos a passarem por um ADR.
+## Catálogo de pastas: famílias e variantes candidatas
 
-## Sprints sem calendário
+Os 30 perfis abaixo são candidatos para revisão. Não são trinta estilos arquiteturais independentes: combinam finalidade, arquitetura, orientação, plataforma e topologia. Padrão de dados como CQRS e orientação por processo só ganham variantes de pastas quando suas responsabilidades justificarem. Não multiplicar uma mesma árvore apenas para trocar linguagem.
 
-| Rodada | Foco | Módulos | Depende de |
+- **Ferramentas e bibliotecas:** CLI pequena; CLI extensível por plugins; biblioteca de domínio; SDK/cliente de API.
+- **Aplicações de negócio:** CRUD em camadas; monólito modular por capacidade; fatias por caso de uso; processos de negócio; portas e adaptadores; Clean Architecture proporcional ao escopo; contextos de domínio com contratos.
+- **Eventos e serviços:** Módulos orientados a eventos com outbox; CQRS com leitura/escrita separadas quando justificado; event sourcing quando histórico/reconstrução justificarem o custo; serviço independente; funções serverless; worker/consumidor de fila.
+- **Dados:** Pipeline ETL/ELT em lote; análise com notebooks e código de produção separados; serviço de inferência com modelo versionado.
+- **Interfaces:** Site estático/conteúdo; aplicação renderizada no servidor; SPA por funcionalidades; frontend híbrido; biblioteca de componentes/design system; mobile multiplataforma; mobile nativo; desktop local.
+- **Topologia de repositórios:** Monorepo de apps e pacotes; múltiplos repositórios com contratos e compatibilidade.
+
+Cada ficha pronta terá ID estável, problema/contexto, perguntas de seleção, quando usar/evitar, arquiteturas compatíveis, árvore completa adaptável, arquivos de entrada/configuração, responsabilidades, dependências/imports, testes, documentação e operações pertinentes, exemplo de mudança, fontes e revisão. A pasta não garante a arquitetura: as fronteiras precisam ser verificáveis. Preservar requisitos específicos do framework e registrar desvios.
+
+## Sprints corrigidas
+
+| Rodada | Entrega para a base | Módulos | Depende de |
 | --- | --- | --- | --- |
-| [T01 · #43](https://github.com/PHnsilva/Triangulum/issues/43) | Mapa editorial e navegação | M03, M06, M15 | — |
-| [T02 · #44](https://github.com/PHnsilva/Triangulum/issues/44) | Domínio, regras, requisitos e RAS | M01, M03 | T01 |
-| [T03 · #45](https://github.com/PHnsilva/Triangulum/issues/45) | Arquiteturas e tecnologias por contexto | M04, M05 | T02 |
-| [T04 · #46](https://github.com/PHnsilva/Triangulum/issues/46) | Projeto, repositórios e ferramentas | M02, M06, M07 | T01 |
-| [T05 · #47](https://github.com/PHnsilva/Triangulum/issues/47) | Frontend e experiência | M08 | T02, T03 |
-| [T06 · #48](https://github.com/PHnsilva/Triangulum/issues/48) | Backend, contratos e dados | M09, M10 | T02, T03 |
-| [T07 · #49](https://github.com/PHnsilva/Triangulum/issues/49) | Segurança e qualidade verificáveis | M11, M12 | T05, T06 |
-| [T08 · #50](https://github.com/PHnsilva/Triangulum/issues/50) | Entrega e operação | M13 | T06, T07 |
-| [T09 · #51](https://github.com/PHnsilva/Triangulum/issues/51) | IA e automação com avaliação | M14, M07 | T04, T07 |
-| [T10 · #52](https://github.com/PHnsilva/Triangulum/issues/52) | Generalidade e curadoria final | M15 e revisão dos demais | T05, T06, T07, T08, T09 |
+| [T01 · #43](https://github.com/PHnsilva/Triangulum/issues/43) | Catálogo de estruturas de pastas por contexto | M06, M03 | — |
+| [T02 · #44](https://github.com/PHnsilva/Triangulum/issues/44) | Roteiro de descoberta do escopo e qualidade de RF/RNF/RAS | M01, M11, M12 | — |
+| [T03 · #45](https://github.com/PHnsilva/Triangulum/issues/45) | Fichas de arquitetura e tecnologia para decisões dos consumidores | M04, M05, M09, M10 | T02 |
+| [T04 · #46](https://github.com/PHnsilva/Triangulum/issues/46) | Configuração portátil de agentes e consulta seletiva | M02, M03, M07, M14, M16 | T01, T02 |
+| [T05 · #47](https://github.com/PHnsilva/Triangulum/issues/47) | Integração documental e backlog com Dodocx e Draftus | M02, M03, M07 | T02, T04 |
+| [T06 · #48](https://github.com/PHnsilva/Triangulum/issues/48) | Integração visual com Nodiagranm e Prototypa | M07, M08, M03 | T02, T03 |
+| [T07 · #49](https://github.com/PHnsilva/Triangulum/issues/49) | Expansão e validação de dezenas de modelos de pastas | M06, M08, M09, M10, M13 | T01, T02, T03 |
+| [T08 · #50](https://github.com/PHnsilva/Triangulum/issues/50) | Curadoria e manutenção de referências de decisão | M15, M05, M11, M12 | T03, T04 |
+| [T09 · #51](https://github.com/PHnsilva/Triangulum/issues/51) | Piloto de decisão e medição de utilidade | M12, M14, M15 | T04, T07, T08 |
+| [T10 · #52](https://github.com/PHnsilva/Triangulum/issues/52) | Automação futura de seleção e geração de estrutura | M06, M07, M14 | T09 |
 
-T04 pode avançar em paralelo ao trabalho que parte de T02. T05 e T06 compartilham contratos e precisam trocar decisões. Segurança, custo, qualidade e acessibilidade entram desde o refinamento; T07 consolida sua verificação. T10 depende dos percursos técnicos que forem efetivamente escolhidos; uma integração opcional excluída do escopo não deve bloquear todo o acervo.
+T01 e T02 podem avançar juntas. Não é necessário aguardar as quatro ferramentas para escrever, revisar ou testar os catálogos; T05/T06 só aplicam integração real quando a ferramenta correspondente estiver validada. O piloto T09 pode usar o percurso manual. Segurança, acessibilidade, custo e qualidade são critérios transversais desde a descoberta.
 
-![Ordem proposta para as rodadas de organização](../diagramas/organizacao-sprints.png)
+![Dependências propostas das rodadas](../diagramas/organizacao-sprints.png)
 
-Fluxo proposto, sem datas. [Fonte editável do Nodiagranm](../diagramas/organizacao-sprints.json). Os ramos indicam trabalho que pode avançar em paralelo; não representam equipes ou duração obrigatórias.
+[Entrada editável do Nodiagranm](../diagramas/organizacao-sprints.json). O desenho indica dependências e não datas, duração ou implementação concluída.
 
-### T01 — Mapa editorial e navegação
+### T01 — Catálogo de estruturas de pastas por contexto
 
-**Issue:** [T01 · #43](https://github.com/PHnsilva/Triangulum/issues/43). **Prioridade:** P0 — começar aqui. **Módulos:** M03, M06, M15.
+**Issue:** [T01 · #43](https://github.com/PHnsilva/Triangulum/issues/43). **Prioridade:** P0 — prioritária.
 
-- [ ] Pedro revisar os 15 módulos, seus limites e os nomes que serão usados nos índices.
-- [ ] Inventariar cada documento como manter, revisar, mover, consolidar ou arquivar; indicar seu módulo principal.
-- [ ] Escolher taxonomia dentro de biblioteca/ e modelos/; registrar um destino por artefato e mapa de redirecionamento.
-- [ ] Atualizar navegação e verificar links antes de mover conteúdo em lote.
+- [ ] Definir a ficha e os filtros de seleção por escopo, organização, arquitetura, plataforma e forma de entrega.
+- [ ] Revisar as nove estruturas existentes e separar famílias de variantes que apenas mudam tecnologia.
+- [ ] Entregar uma primeira seleção de árvores completas e preparar a expansão justificada para 24–30 perfis na T07.
+- [ ] Para cada árvore explicar responsabilidade, dependências permitidas, testes, documentação, configuração, migração e quando NÃO usar.
 
-**Aceite:** Uma pessoa localiza frontend, backend, requisitos/RAS, arquitetura, tecnologias e ferramentas a partir do README; cada artefato tem destino definido e não há cópias concorrentes.
+**Aceite:** Um agente compara candidatos a partir do problema e encontra um modelo de árvore adaptável com justificativa. Apenas entradas com conteúdo revisado são marcadas prontas; a lista de 30 é uma meta planejada.
 
-**Revisão de Pedro:** Aprovar nomes, fronteiras e ordem da migração. A estrutura atual é inventário; as novas áreas ainda não estão implementadas.
+**Revisão de Pedro:** Pedro valida se a estrutura facilita mudanças reais e se respeita o contexto; o catálogo não é a estrutura interna do Triangulum.
 
-### T02 — Domínio, regras, requisitos e RAS
+### T02 — Roteiro de descoberta do escopo e qualidade de RF/RNF/RAS
 
-**Issue:** [T02 · #44](https://github.com/PHnsilva/Triangulum/issues/44). **Prioridade:** P0 — fundamento. **Módulos:** M01, M03.
+**Issue:** [T02 · #44](https://github.com/PHnsilva/Triangulum/issues/44). **Prioridade:** P0 — prioritária.
 
-- [ ] Separar regras de negócio, RF, RNF, restrições técnicas e critérios de aceite.
-- [ ] Criar exemplos de RAS de concorrência, segurança, desempenho e recuperação com estímulo, ambiente, resposta e medida.
-- [ ] Ligar objetivo, caso de uso, regra, requisito, RAS, ADR e teste em uma matriz pequena.
-- [ ] Revisar com Pedro termos, hipóteses e critérios de suficiência documental.
+- [ ] Definir perguntas condicionais sobre problema, pessoas, processos, regras, dados, interfaces, escala, qualidade, operação e orçamento.
+- [ ] Separar fatos, hipóteses, preferências, decisões e lacunas; perguntar o que muda uma decisão sem exigir um questionário inteiro.
+- [ ] Criar exemplos e contraexemplos de regras, requisitos e RAS dos projetos consumidores.
+- [ ] Exigir rastreabilidade e deixar pendente o que não foi confirmado com Pedro.
 
-**Aceite:** Um recorte demonstra a cadeia regra → requisito → RAS → decisão → teste; o critério para um requisito ser arquiteturalmente significativo está explícito.
+**Aceite:** Dado um problema incompleto, o agente faz perguntas relevantes e produz um escopo revisável do projeto de destino; importância de negócio isolada não transforma um requisito em RAS.
 
-**Revisão de Pedro:** Validar os exemplos e as medidas. Não inventar metas de desempenho nem obrigar todos os projetos a preencher documentos sem utilidade.
+**Revisão de Pedro:** Confirmar o comportamento e as medidas; não inventar tempos, volumes, tecnologias ou regra de negócio.
 
-### T03 — Arquiteturas e tecnologias por contexto
+### T03 — Fichas de arquitetura e tecnologia para decisões dos consumidores
 
-**Issue:** [T03 · #45](https://github.com/PHnsilva/Triangulum/issues/45). **Prioridade:** P1 — orientar escolhas. **Módulos:** M04, M05.
+**Issue:** [T03 · #45](https://github.com/PHnsilva/Triangulum/issues/45). **Prioridade:** P1.
 
-- [ ] Comparar camadas, monólito modular, portas e adaptadores, fatias verticais, eventos, serviços e integração de legado por cenário.
-- [ ] Tratar separadamente organização de código, modelo de dados, unidades de execução e implantação.
-- [ ] Montar ficha de stack: requisitos atendidos, alternativas, licenças, maturidade, suporte, custo, limites e critério de revisão.
-- [ ] Usar fontes primárias e registrar quando uma prova técnica ainda é necessária.
+- [ ] Relacionar padrões e tecnologias a problemas e cenários, não a listas de preferidos.
+- [ ] Definir fichas com contexto, sinais favoráveis/contrários, alternativas, trade-offs, requisitos afetados e fontes.
+- [ ] Usar cache/cache-aside/Redis e bancos relacionais versus Cassandra como casos de seleção com perguntas e custos a verificar.
+- [ ] Distinguir padrão arquitetural, organização de código, produto tecnológico, hospedagem e configuração.
 
-**Aceite:** Ao menos três contextos distintos possuem alternativas, trade-offs, RAS e decisão revisável; a stack não é prescrita apenas por preferência.
+**Aceite:** Um consumidor recebe alternativas justificadas e incertezas explícitas; a base ajuda a formular a decisão com Pedro, sem impor Redis, microserviços ou uma stack universal.
 
-**Revisão de Pedro:** Escolher quais contextos e stacks terão exemplos mantidos. O catálogo é expansível, sem promessa de cobrir toda arquitetura existente.
+**Revisão de Pedro:** Validar necessidades antes de escolher componentes; consultar documentação oficial atual para custo, licença, segurança e compatibilidade.
 
-### T04 — Projeto, repositórios e ferramentas
+### T04 — Configuração portátil de agentes e consulta seletiva
 
-**Issue:** [T04 · #46](https://github.com/PHnsilva/Triangulum/issues/46). **Prioridade:** P1 — pode avançar após T01. **Módulos:** M02, M06, M07.
+**Issue:** [T04 · #46](https://github.com/PHnsilva/Triangulum/issues/46). **Prioridade:** P1.
 
-- [ ] Separar a organização do acervo dos templates para projetos consumidores.
-- [ ] Revisar convenções, branches, PRs, ownership, licenças e backlog por entrega.
-- [ ] Validar o catálogo das ferramentas de Pedro: estado publicado, instalação, licença, acesso e custo por modo de uso.
-- [ ] Criar ficha reutilizável e exemplo mínimo seguro; manter implementação de cada tool no repositório dono.
+- [ ] Criar entrada curta com IDs, categorias, metadados e links para leitura sob demanda.
+- [ ] Validar a configuração guiada em outro ambiente limpo: ferramentas, identidade, acesso mínimo, pedidos de permissão e processos independentes.
+- [ ] Definir o protocolo: compreender problema → perguntar → recuperar fichas pertinentes → comparar → validar com Pedro → registrar no projeto consumidor.
+- [ ] Propor uma instrução global curta e um roteiro reutilizável de skill, sem injetar todo o catálogo no AGENTS.md.
+- [ ] Registrar a revisão do Triangulum consultada, decisões aceitas e lacunas pesquisadas no repositório consumidor.
 
-**Aceite:** Cada ferramenta apresentada como utilizável tem fonte pública, pré-requisitos e limitações conferidos. Projetos privados ou apenas planejados não aparecem como instalação disponível.
+**Aceite:** Um humano ou agente localiza material pertinente sem ler todo o acervo; o protocolo respeita as instruções e as autorizações do projeto de destino.
 
-**Revisão de Pedro:** Pedro indicar ferramentas adicionais e autorizar eventual divulgação de projetos ainda privados. Verificar os READMEs e versões antes de recomendar.
+**Revisão de Pedro:** A proposta de instrução global será revisada antes da adoção; esta entrega não altera automaticamente configurações pessoais.
 
-### T05 — Frontend e experiência
+### T05 — Integração documental e backlog com Dodocx e Draftus
 
-**Issue:** [T05 · #47](https://github.com/PHnsilva/Triangulum/issues/47). **Prioridade:** P1 — primeira jornada. **Módulos:** M08.
+**Issue:** [T05 · #47](https://github.com/PHnsilva/Triangulum/issues/47). **Prioridade:** P1.
 
-- [ ] Separar princípios comuns de guias específicos de web, mobile e desktop.
-- [ ] Comparar renderização, estado, navegação, componentes e design system pelos RAS.
-- [ ] Documentar formulário e seus estados de erro, sessão expirada, vazio e recuperação.
-- [ ] Definir avaliação com teclado, acessibilidade, rede lenta e contrato de API.
+- [ ] Definir fatos de entrada e saídas esperadas das duas ferramentas sem duplicar escopo ou regras.
+- [ ] Dodocx: documentação editável, coerência entre formatos e evidências do projeto consumidor.
+- [ ] Draftus: converter entregas acordadas em issues, dependências e Project com preview e aplicação autorizada.
+- [ ] Preparar um percurso manual equivalente; habilitar integração real somente quando cada contrato e capacidade estiverem validados.
 
-**Aceite:** Uma jornada fictícia possui wireframe, estados, regras e roteiro de testes; fica claro o que é desenho e o que é executável.
+**Aceite:** Escopo e decisões são fontes dos documentos e do backlog, com IDs e vínculos preservados; tool indisponível não bloqueia construir e testar a base.
 
-**Revisão de Pedro:** Escolher a jornada e os clientes que receberão implementação depois, evitando criar exemplos vazios de todas as tecnologias.
+**Revisão de Pedro:** Conferir versão, disponibilidade e limites no repositório de cada ferramenta; comparar resultado manual e automatizado antes de adotar.
 
-### T06 — Backend, contratos e dados
+### T06 — Integração visual com Nodiagranm e Prototypa
 
-**Issue:** [T06 · #48](https://github.com/PHnsilva/Triangulum/issues/48). **Prioridade:** P1 — consistência e integração. **Módulos:** M09, M10.
+**Issue:** [T06 · #48](https://github.com/PHnsilva/Triangulum/issues/48). **Prioridade:** P2.
 
-- [ ] Revisar fronteiras de domínio, contratos, validação, erros e autorização.
-- [ ] Exemplificar persistência, concorrência, migrações, idempotência e propriedade dos dados.
-- [ ] Explicitar quando usar fila, outbox, cache e processamento síncrono ou assíncrono.
-- [ ] Planejar e executar uma prova de contrato e transação quando houver implementação autorizada.
+- [ ] Definir a entrada semântica de diagramas e wireframes a partir de fluxos, módulos, regras e requisitos confirmados.
+- [ ] Nodiagranm: gerar a visão adequada aos stakeholders e conferir sua fidelidade.
+- [ ] Prototypa: preparar o contrato de jornadas, estados e wireframes sem presumir implementação disponível.
+- [ ] Manter fontes e exportações ligadas à revisão documental e distinguir desenho de interface implementada.
 
-**Aceite:** Um fluxo liga API, regra, modelo de dados, falhas e teste. Propostas de persistência não são declaradas validadas por funções puras.
+**Aceite:** Os stakeholders conseguem revisar fluxos e decisões; o agente também pode usar imagens como evidência complementar, mantendo fatos e contratos em texto estruturado.
 
-**Revisão de Pedro:** Escolher banco e stack do exemplo a partir dos requisitos; aprovar contratos e limites de consistência.
+**Revisão de Pedro:** A integração com uma ferramenta visual ainda não pronta é planejada; não bloqueia o protocolo textual do Triangulum.
 
-### T07 — Segurança e qualidade verificáveis
+### T07 — Expansão e validação de dezenas de modelos de pastas
 
-**Issue:** [T07 · #49](https://github.com/PHnsilva/Triangulum/issues/49). **Prioridade:** P1 — validação transversal. **Módulos:** M11, M12.
+**Issue:** [T07 · #49](https://github.com/PHnsilva/Triangulum/issues/49). **Prioridade:** P2.
 
-- [ ] Revisar ameaças, privacidade, papéis e isolamento na jornada escolhida.
-- [ ] Mapear riscos a testes de unidade, integração, contrato, jornada, acessibilidade e carga quando cabíveis.
-- [ ] Definir evidências e ambiente de execução; distinguir teste executado de cenário planejado.
-- [ ] Revisar segredos, dependências, licenças e práticas de CI.
+- [ ] Expandir para 24–30 perfis distintos e úteis, revendo com Pedro a lista candidata.
+- [ ] Entregar árvore real adaptável, arquivos de configuração pertinentes, responsabilidades e regras de importação por perfil.
+- [ ] Oferecer variações por processo, capacidade, caso de uso, camadas, plataforma e topologia, explicando combinações válidas.
+- [ ] Validar amostras por mudança concreta e testes de fronteira; não contar cópias renomeadas como novas arquiteturas.
 
-**Aceite:** Riscos prioritários têm controle e evidência ou pendência explícita; a matriz de RAS não possui aceite sem verificação correspondente.
+**Aceite:** O catálogo contém dezenas de modelos prontos para adaptação, com índice e filtros; cada perfil indica arquitetura compatível, escopo, limitações e origem. Entradas vazias não contam.
 
-**Revisão de Pedro:** Segurança e qualidade entram desde T02/T03; esta sprint consolida a avaliação, não autoriza adiá-las até aqui.
+**Revisão de Pedro:** Quantidade é uma meta de cobertura; rejeitar variantes redundantes e aprovar adaptações às convenções obrigatórias da linguagem/framework.
 
-### T08 — Entrega e operação
+### T08 — Curadoria e manutenção de referências de decisão
 
-**Issue:** [T08 · #50](https://github.com/PHnsilva/Triangulum/issues/50). **Prioridade:** P2 — operacionalizar. **Módulos:** M13.
+**Issue:** [T08 · #50](https://github.com/PHnsilva/Triangulum/issues/50). **Prioridade:** P2.
 
-- [ ] Documentar ambientes, configuração, CI e critérios de release por contexto.
-- [ ] Definir logs sem dados sensíveis, métricas, objetivos de serviço e diagnóstico.
-- [ ] Preparar rollback, backup e roteiro de restauração com critérios de sucesso.
-- [ ] Conferir custos e cotas oficiais antes de executar qualquer serviço; oferecer caminho local gratuito.
+- [ ] Definir evidência, autoria, licença, data de verificação e revisão aplicável em cada ficha.
+- [ ] Quando houver lacuna, pesquisar fonte externa adequada e propor inclusão revisada por Pedro.
+- [ ] Separar princípios duradouros de preços, cotas, APIs, licenças e compatibilidade que exigem nova verificação.
+- [ ] Definir atualização por mudança relevante ou necessidade observada; evitar importações indiscriminadas e PRs artificiais.
 
-**Aceite:** Existe roteiro demonstrável de publicar, observar e recuperar a jornada, com estado real e limitações registrados.
+**Aceite:** Cada recomendação possui contexto, limites e fonte rastreável; material desatualizado é sinalizado e uma informação externa não vira regra universal automaticamente.
 
-**Revisão de Pedro:** Aprovar o ambiente e qualquer execução externa. Não há deploy ou cobrança autorizado por este planejamento.
+**Revisão de Pedro:** Escolher fontes por pertinência, não apenas popularidade ou por estarem dentro da base.
 
-### T09 — IA e automação com avaliação
+### T09 — Piloto de decisão e medição de utilidade
 
-**Issue:** [T09 · #51](https://github.com/PHnsilva/Triangulum/issues/51). **Prioridade:** P2 — integração opcional. **Módulos:** M14, M07.
+**Issue:** [T09 · #51](https://github.com/PHnsilva/Triangulum/issues/51). **Prioridade:** P2.
 
-- [ ] Documentar instruções para agentes, interfaces de tools, MCP e limites de ação.
-- [ ] Tratar conteúdo não confiável, segredos, permissões e intervenção humana.
-- [ ] Definir avaliação de qualidade e custo por tarefa, incluindo execução manual como comparação.
-- [ ] Vincular integrações a capacidades verificadas; evitar PRs automáticos sem mudança útil.
+- [ ] Comparar tarefas equivalentes com e sem Triangulum, usando modelo, configuração e critérios de qualidade iguais.
+- [ ] Medir chamadas externas, conteúdo lido, tokens/consumo disponível, tempo até decisão aceita, correções e qualidade técnica.
+- [ ] Incluir casos ambíguos, estrutura por processo e cache/banco com restrição de custo; alternar ordem e repetir amostras.
+- [ ] Reportar resultados negativos, indisponibilidade de métricas e limitações; testar ferramentas manualmente quando integrações não estiverem prontas.
 
-**Aceite:** Um percurso opcional possui entradas, saídas, limites, custo conhecido e critério de aprovação; alegações de economia têm método e evidência ou permanecem hipótese.
+**Aceite:** Há evidência auditável de utilidade ou de falhas sem prometer percentual de economia; menos chamadas não é tratado como prova de menor consumo total.
 
-**Revisão de Pedro:** Escolher quais integrações realmente facilitam o uso do acervo e quais ainda não devem ser divulgadas.
+**Revisão de Pedro:** Pedro avalia compreensão e adequação. Não executar benchmark pago nem compras de créditos por causa desta issue.
 
-### T10 — Generalidade e curadoria final
+### T10 — Automação futura de seleção e geração de estrutura
 
-**Issue:** [T10 · #52](https://github.com/PHnsilva/Triangulum/issues/52). **Prioridade:** P2 — consolidar e replanejar. **Módulos:** M15 e revisão dos demais.
+**Issue:** [T10 · #52](https://github.com/PHnsilva/Triangulum/issues/52). **Prioridade:** P2.
 
-- [ ] Aplicar o percurso a dois contextos contrastantes além de revisar reservas, por exemplo biblioteca/CLI e produto com API/interface.
-- [ ] Selecionar referências para decisões concretas e escrever limites de aplicação.
-- [ ] Eliminar duplicações e verificar licenças, links, versões e exemplos executáveis.
-- [ ] Pedro revisar o que deve continuar, aprofundar ou sair; abrir novas entregas apenas por lacuna demonstrada.
+- [ ] Avaliar se os erros do piloto justificam uma CLI ou MCP local determinístico.
+- [ ] Separar validação/geração mecânica de pastas da decisão humana sobre escopo e arquitetura.
+- [ ] Exigir preview, revisão fixada do catálogo, preservação de arquivos existentes e ação autorizada para aplicar.
+- [ ] Considerar interface apenas se filtros, edição ou comparação visual resolverem necessidade demonstrada.
 
-**Aceite:** O acervo permite adaptar o método a contextos diferentes sem exigir a stack, a ferramenta ou a cerimônia do exemplo original.
+**Aceite:** Uma decisão documentada escolhe manter o repositório ou abrir o escopo de uma ferramenta separada; nenhum sistema novo é construído só para armazenar Markdown.
 
-**Revisão de Pedro:** Não existe data final. Esta rodada termina por aceite do escopo e gera nova priorização se necessário.
+**Revisão de Pedro:** Não há compromisso de implementar CLI, MCP, busca vetorial ou interface antes de medir a necessidade.
 
-## Primeira sessão de revisão manual
+## Retomada e aceite
 
-1. Abrir T01 e aceitar, renomear ou juntar módulos; conferir se cada assunto tem dono e se algum limite é artificial.
-2. Escolher um recorte pequeno de conteúdo para migrar e uma jornada para revisar em T02; evitar reescrever o acervo inteiro de uma vez.
-3. Conferir ferramentas que deseja divulgar no [catálogo inicial](catalogo-ferramentas.md); completar instalação, licença, versão e custos antes de recomendar uso.
-4. Selecionar as fontes abaixo para leitura crítica e marcar aceitação, adaptação ou descarte com motivo.
-5. Só iniciar a execução da próxima entrega quando seu escopo e aceite estiverem claros. Datas e estimativas podem continuar ausentes.
-
-## Referências para revisão
-
-A seleção foi conferida nas páginas oficiais, mas não substitui leitura integral, avaliação metodológica ou decisão de adoção. Nenhum serviço ou API das referências foi executado. Materiais pagos não são pré-requisito deste plano.
-
-- **R01 · Requisitos:** [IREB CPRE](https://cpre.ireb.org/en/downloads-and-resources/downloads). Revisar syllabus e handbook para elicitação, documentação e validação. O centro pode exigir conta gratuita para download.
-- **R02 · RAS e qualidade:** [SEI — Quality Attribute Workshops, Third Edition](https://sei.cmu.edu/library/quality-attribute-workshops-qaws-third-edition/). Usar cenários refinados e priorizados; adaptar o método ao risco, sem copiar cerimônias indiscriminadamente.
-- **R03 · Arquitetura:** [arc42 — Quality Requirements](https://docs.arc42.org/section-10/). Relacionar atributos e cenários às decisões; arc42 é referência documental, não uma stack.
-- **R04 · Frontend:** [MDN Learn web development](https://developer.mozilla.org/en-US/docs/Learn_web_development). Base de fundamentos web; selecionar tópicos que correspondam à jornada.
-- **R05 · Acessibilidade:** [W3C — WCAG Overview](https://www.w3.org/WAI/standards-guidelines/wcag/). Escolher critérios aplicáveis e método de avaliação; um checklist não demonstra conformidade.
-- **R06 · Contratos:** [OpenAPI Specification](https://spec.openapis.org/oas/latest.html). Descrever interfaces HTTP e validar compatibilidade das ferramentas com a versão escolhida.
-- **R07 · Segurança:** [OWASP ASVS](https://asvs.owasp.org/). Selecionar requisitos de segurança e verificação conforme risco; não declarar certificação pelo uso do documento.
-- **R08 · Operação:** [Google SRE Book](https://sre.google/sre-book/table-of-contents/). Consultar objetivos de serviço, observação e recuperação. Adaptar a escala e as práticas ao contexto.
-- **R09 · Estrutura e documentação:** [Pesquisa já existente no acervo](../../modelos/estruturas/fontes.md). Comparar fontes primárias, atribuição e limites; revisar relevância antes de incorporar recomendações.
-
-## Critério de conclusão de cada entrega
-
-Pedro revisa utilidade, clareza, fontes e licença. O PR deve informar o que mudou e como foi verificado, com links locais válidos, diagramas coerentes e teste pertinente quando houver código. Conteúdo planejado permanece identificado. Qualquer alteração de stack, deploy, custo ou acesso depende do escopo aprovado para aquela execução. A versão em [PDF](plano-modulos-sprints.pdf) acompanha este Markdown; este arquivo é a fonte editável.
+Começar revisando as famílias de pastas e duas situações reais de uso. Escolher os primeiros perfis para completar; revisar o roteiro de perguntas; só depois aplicar a base a um novo repositório. Referências iniciais e limites estão no [escopo da base](base-referencias.md); as ferramentas estão no [catálogo das quatro ferramentas](catalogo-ferramentas.md). Este [PDF](plano-modulos-sprints.pdf) acompanha o Markdown editável. A entrada e os exemplos de configuração estão preparados para revisão; o teste em outro ambiente e a execução dos catálogos permanecem pendentes.
